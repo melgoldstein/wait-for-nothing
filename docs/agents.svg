@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 431" font-family="system-ui, sans-serif" role="img" aria-label="Share of rounds that waited for nothing, for 13 agents">
+<rect width="860" height="431" rx="8" fill="#fff"/>
+<text x="178" y="27" font-size="16" font-weight="600" fill="#191919">Rounds that waited for nothing</text>
+<text x="178" y="46" font-size="12" fill="#666">share of all rounds, 30 runs of each agent. Thin lines: 95% range</text>
+<text x="836" y="46" font-size="12" fill="#666" text-anchor="end">look-ups in one command</text>
+<line x1="178.0" x2="178.0" y1="64" y2="401" stroke="#e7e7e7"/>
+<text x="178.0" y="418" font-size="11" fill="#666" text-anchor="middle">0%</text>
+<line x1="263.3" x2="263.3" y1="64" y2="401" stroke="#e7e7e7"/>
+<text x="263.3" y="418" font-size="11" fill="#666" text-anchor="middle">10%</text>
+<line x1="348.7" x2="348.7" y1="64" y2="401" stroke="#e7e7e7"/>
+<text x="348.7" y="418" font-size="11" fill="#666" text-anchor="middle">20%</text>
+<line x1="434.0" x2="434.0" y1="64" y2="401" stroke="#e7e7e7"/>
+<text x="434.0" y="418" font-size="11" fill="#666" text-anchor="middle">30%</text>
+<line x1="519.3" x2="519.3" y1="64" y2="401" stroke="#e7e7e7"/>
+<text x="519.3" y="418" font-size="11" fill="#666" text-anchor="middle">40%</text>
+<line x1="604.7" x2="604.7" y1="64" y2="401" stroke="#e7e7e7"/>
+<text x="604.7" y="418" font-size="11" fill="#666" text-anchor="middle">50%</text>
+<line x1="690.0" x2="690.0" y1="64" y2="401" stroke="#e7e7e7"/>
+<text x="690.0" y="418" font-size="11" fill="#666" text-anchor="middle">60%</text>
+<text x="168" y="89" font-size="13" fill="#191919" text-anchor="end">gpt-5.6-sol</text>
+<path d="M178 75H228.6q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M213.8 84.5H252.2M213.8 81v7M252.2 81v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="259.2" y="89" font-size="12" fill="#191919">6.4%</text>
+<text x="836" y="89" font-size="12" fill="#191919" text-anchor="end">3.7</text>
+<text x="168" y="114" font-size="13" fill="#191919" text-anchor="end">gpt-5.6-luna</text>
+<path d="M178 100H293.5q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M267.6 109.5H331.6M267.6 106v7M331.6 106v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="338.6" y="114" font-size="12" fill="#191919">14.0%</text>
+<text x="836" y="114" font-size="12" fill="#191919" text-anchor="end">3.1</text>
+<text x="168" y="139" font-size="13" fill="#191919" text-anchor="end">grok-4.5</text>
+<path d="M178 125H305.4q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M278.7 134.5H341.8M278.7 131v7M341.8 131v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="348.8" y="139" font-size="12" fill="#191919">15.4%</text>
+<text x="836" y="139" font-size="12" fill="#191919" text-anchor="end">2.8</text>
+<text x="168" y="164" font-size="13" fill="#191919" text-anchor="end">claude-fable-5</text>
+<path d="M178 150H373.7q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M352.9 159.5H404.1M352.9 156v7M404.1 156v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="411.1" y="164" font-size="12" fill="#191919">23.4%</text>
+<text x="836" y="164" font-size="12" fill="#191919" text-anchor="end">1.5</text>
+<text x="168" y="189" font-size="13" fill="#191919" text-anchor="end">claude-opus-5</text>
+<path d="M178 175H375.4q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M347.0 184.5H407.5M347.0 181v7M407.5 181v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="414.5" y="189" font-size="12" fill="#191919">23.6%</text>
+<text x="836" y="189" font-size="12" fill="#191919" text-anchor="end">1.4</text>
+<text x="168" y="214" font-size="13" fill="#191919" text-anchor="end">qwen3.5-35b-a3b</text>
+<path d="M178 200H394.2q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M368.3 209.5H427.2M368.3 206v7M427.2 206v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="434.2" y="214" font-size="12" fill="#191919">25.8%</text>
+<text x="836" y="214" font-size="12" fill="#191919" text-anchor="end">1.0</text>
+<text x="168" y="239" font-size="13" fill="#191919" text-anchor="end">claude-sonnet-5</text>
+<path d="M178 225H444.5q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M406.7 234.5H486.1M406.7 231v7M486.1 231v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="493.1" y="239" font-size="12" fill="#191919">31.7%</text>
+<text x="836" y="239" font-size="12" fill="#191919" text-anchor="end">1.1</text>
+<text x="168" y="264" font-size="13" fill="#191919" text-anchor="end">glm-5.2</text>
+<path d="M178 250H454.7q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M422.9 259.5H491.2M422.9 256v7M491.2 256v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="498.2" y="264" font-size="12" fill="#191919">32.9%</text>
+<text x="836" y="264" font-size="12" fill="#191919" text-anchor="end">1.2</text>
+<text x="168" y="289" font-size="13" fill="#191919" text-anchor="end">qwen3.6-35b-a3b</text>
+<path d="M178 275H476.1q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M451.9 284.5H511.7M451.9 281v7M511.7 281v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="518.7" y="289" font-size="12" fill="#191919">35.4%</text>
+<text x="836" y="289" font-size="12" fill="#191919" text-anchor="end">1.0</text>
+<text x="168" y="314" font-size="13" fill="#191919" text-anchor="end">mimo-v2.5-pro</text>
+<path d="M178 300H480.3q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M428.9 309.5H539.0M428.9 306v7M539.0 306v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="546.0" y="314" font-size="12" fill="#191919">35.9%</text>
+<text x="836" y="314" font-size="12" fill="#191919" text-anchor="end">1.0</text>
+<text x="168" y="339" font-size="13" fill="#191919" text-anchor="end">deepseek-v4-pro</text>
+<path d="M178 325H482.1q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M428.9 334.5H542.4M428.9 331v7M542.4 331v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="549.4" y="339" font-size="12" fill="#191919">36.1%</text>
+<text x="836" y="339" font-size="12" fill="#191919" text-anchor="end">1.0</text>
+<text x="168" y="364" font-size="13" fill="#191919" text-anchor="end">minimax-m3</text>
+<path d="M178 350H528.1q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M484.3 359.5H579.9M484.3 356v7M579.9 356v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="586.9" y="364" font-size="12" fill="#191919">41.5%</text>
+<text x="836" y="364" font-size="12" fill="#191919" text-anchor="end">1.0</text>
+<text x="168" y="389" font-size="13" fill="#191919" text-anchor="end">qwen3.6-27b</text>
+<path d="M178 375H535.8q4 0 4 4v11q0 4 -4 4H178z" fill="#257de0"/>
+<path d="M499.7 384.5H585.0M499.7 381v7M585.0 381v7" stroke="#191919" stroke-width="1.2" fill="none"/>
+<text x="592.0" y="389" font-size="12" fill="#191919">42.4%</text>
+<text x="836" y="389" font-size="12" fill="#191919" text-anchor="end">1.0</text>
+</svg>

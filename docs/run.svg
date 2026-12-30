@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 617" class="run moving" role="img" aria-label="35 rounds were used, 19 were needed" font-family="system-ui, sans-serif">
+<style>
+.paper{fill:#fff}.head{font-size:17px;font-weight:600;fill:#191919}.tick,.note{font-size:10.5px;fill:#666}.tick{text-anchor:middle}
+.grid{stroke:#e7e7e7}.line{font:9.5px ui-monospace,Consolas,monospace;fill:#666}.hit{fill:transparent}
+.look .block,.key.look{fill:#257de0}.change .block,.key.change{fill:#f47230}.ghost{fill:none;stroke:#c2c2c2;opacity:0}.saved{fill:#efefef;opacity:0}
+
+.block{animation:fall 9s cubic-bezier(.5,0,.2,1) infinite;animation-delay:calc(var(--n)*12ms)}
+.ghost,.saved,.now{animation:show 9s linear infinite}.was{animation:hide 9s linear infinite}
+@keyframes fall{0%,22%{transform:none}36%,92%{transform:translateX(var(--d))}100%{transform:none}}
+@keyframes show{0%,28%{opacity:0}35%,91%{opacity:1}95%,100%{opacity:0}}
+@keyframes hide{0%,22%{opacity:1}27%,96%{opacity:0}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.block{animation:none;transform:translateX(var(--d))}
+.ghost,.saved,.now{animation:none;opacity:1}.was{animation:none;opacity:0}}</style>
+<rect class="paper" width="900" height="617" rx="8"/>
+<text class="head was" x="14" y="26">35 rounds, one after another</text>
+<text class="head now" x="14" y="26">19 rounds were needed, 16 waited for nothing</text>
+<text class="tick" x="20.7" y="50">1</text>
+<line class="grid" x1="13.0" x2="13.0" y1="55" y2="589"/>
+<line class="grid" x1="28.5" x2="28.5" y1="55" y2="589"/>
+<line class="grid" x1="44.0" x2="44.0" y1="55" y2="589"/>
+<line class="grid" x1="59.5" x2="59.5" y1="55" y2="589"/>
+<text class="tick" x="82.7" y="50">5</text>
+<line class="grid" x1="74.9" x2="74.9" y1="55" y2="589"/>
+<line class="grid" x1="90.4" x2="90.4" y1="55" y2="589"/>
+<line class="grid" x1="105.9" x2="105.9" y1="55" y2="589"/>
+<line class="grid" x1="121.4" x2="121.4" y1="55" y2="589"/>
+<line class="grid" x1="136.9" x2="136.9" y1="55" y2="589"/>
+<text class="tick" x="160.1" y="50">10</text>
+<line class="grid" x1="152.4" x2="152.4" y1="55" y2="589"/>
+<line class="grid" x1="167.9" x2="167.9" y1="55" y2="589"/>
+<line class="grid" x1="183.3" x2="183.3" y1="55" y2="589"/>
+<line class="grid" x1="198.8" x2="198.8" y1="55" y2="589"/>
+<line class="grid" x1="214.3" x2="214.3" y1="55" y2="589"/>
+<text class="tick" x="237.5" y="50">15</text>
+<line class="grid" x1="229.8" x2="229.8" y1="55" y2="589"/>
+<line class="grid" x1="245.3" x2="245.3" y1="55" y2="589"/>
+<line class="grid" x1="260.8" x2="260.8" y1="55" y2="589"/>
+<line class="grid" x1="276.3" x2="276.3" y1="55" y2="589"/>
+<line class="grid" x1="291.7" x2="291.7" y1="55" y2="589"/>
+<text class="tick" x="315.0" y="50">20</text>
+<line class="grid" x1="307.2" x2="307.2" y1="55" y2="589"/>
+<line class="grid" x1="322.7" x2="322.7" y1="55" y2="589"/>
+<line class="grid" x1="338.2" x2="338.2" y1="55" y2="589"/>
+<line class="grid" x1="353.7" x2="353.7" y1="55" y2="589"/>
+<line class="grid" x1="369.2" x2="369.2" y1="55" y2="589"/>
+<text class="tick" x="392.4" y="50">25</text>
+<line class="grid" x1="384.7" x2="384.7" y1="55" y2="589"/>
+<line class="grid" x1="400.1" x2="400.1" y1="55" y2="589"/>
+<line class="grid" x1="415.6" x2="415.6" y1="55" y2="589"/>
+<line class="grid" x1="431.1" x2="431.1" y1="55" y2="589"/>
+<line class="grid" x1="446.6" x2="446.6" y1="55" y2="589"/>
+<text class="tick" x="469.8" y="50">30</text>
+<line class="grid" x1="462.1" x2="462.1" y1="55" y2="589"/>
+<line class="grid" x1="477.6" x2="477.6" y1="55" y2="589"/>
+<line class="grid" x1="493.1" x2="493.1" y1="55" y2="589"/>
+<line class="grid" x1="508.5" x2="508.5" y1="55" y2="589"/>
+<line class="grid" x1="524.0" x2="524.0" y1="55" y2="589"/>
+<text class="tick" x="547.3" y="50">35</text>
+<line class="grid" x1="539.5" x2="539.5" y1="55" y2="589"/>
+<rect class="saved" x="307.2" y="55" width="247.8" height="534"/>
+<g class="call look" data-call="1" tabindex="-1"><rect class="hit" x="0" y="58" width="900" height="15"/><rect class="ghost" x="14.0" y="60" width="13.5" height="11" rx="2"/><rect class="block" x="14.0" y="60" width="13.5" height="11" rx="2" style="--d:0.0px;--n:1"/><text class="line" x="576" y="69">grep -rn &quot;GetWorkloadslicingRayClusterCustomAnnotat…</text></g>
+<g class="call look" data-call="2" tabindex="-1"><rect class="hit" x="0" y="73" width="900" height="15"/><rect class="ghost" x="29.5" y="75" width="13.5" height="11" rx="2"/><rect class="block" x="29.5" y="75" width="13.5" height="11" rx="2" style="--d:0.0px;--n:2"/><text class="line" x="576" y="84">sed -n 300:420p pkg/controller/jobs/raycluster/comm…</text></g>
+<g class="call look" data-call="3" tabindex="-1"><rect class="hit" x="0" y="88" width="900" height="15"/><rect class="ghost" x="45.0" y="90" width="13.5" height="11" rx="2"/><rect class="block" x="45.0" y="90" width="13.5" height="11" rx="2" style="--d:-15.5px;--n:3"/><text class="line" x="576" y="99">grep -rn &quot;GetCustomAnnotations&quot; --include=*.go pkg/…</text></g>
+<g class="call look" data-call="4" tabindex="-1"><rect class="hit" x="0" y="103" width="900" height="15"/><rect class="ghost" x="60.5" y="105" width="13.5" height="11" rx="2"/><rect class="block" x="60.5" y="105" width="13.5" height="11" rx="2" style="--d:-15.5px;--n:4"/><text class="line" x="576" y="114">grep -rn &quot;GetCustomAnnotations\|RayClusterGeneratio…</text></g>
+<g class="call look" data-call="5" tabindex="-1"><rect class="hit" x="0" y="118" width="900" height="15"/><rect class="ghost" x="75.9" y="120" width="13.5" height="11" rx="2"/><rect class="block" x="75.9" y="120" width="13.5" height="11" rx="2" style="--d:-46.5px;--n:5"/><text class="line" x="576" y="129">grep -rn &quot;GetCustomAnnotations\|GetWorkloadslicing&quot;…</text></g>
+<g class="call look" data-call="6" tabindex="-1"><rect class="hit" x="0" y="133" width="900" height="15"/><rect class="ghost" x="91.4" y="135" width="13.5" height="11" rx="2"/><rect class="block" x="91.4" y="135" width="13.5" height="11" rx="2" style="--d:-46.5px;--n:6"/><text class="line" x="576" y="144">ls pkg/controller/jobs/raycluster/; grep -rn &quot;GetCu…</text></g>
+<g class="call look" data-call="7" tabindex="-1"><rect class="hit" x="0" y="148" width="900" height="15"/><rect class="ghost" x="106.9" y="150" width="13.5" height="11" rx="2"/><rect class="block" x="106.9" y="150" width="13.5" height="11" rx="2" style="--d:-46.5px;--n:7"/><text class="line" x="576" y="159">git log --oneline -5; grep -rn &quot;PodsetReplicaSizes\…</text></g>
+<g class="call look" data-call="8" tabindex="-1"><rect class="hit" x="0" y="163" width="900" height="15"/><rect class="ghost" x="122.4" y="165" width="13.5" height="11" rx="2"/><rect class="block" x="122.4" y="165" width="13.5" height="11" rx="2" style="--d:-77.4px;--n:8"/><text class="line" x="576" y="174">grep -rn &quot;RayCluster&quot; pkg/controller/jobframework/r…</text></g>
+<g class="call look" data-call="9" tabindex="-1"><rect class="hit" x="0" y="178" width="900" height="15"/><rect class="ghost" x="137.9" y="180" width="13.5" height="11" rx="2"/><rect class="block" x="137.9" y="180" width="13.5" height="11" rx="2" style="--d:-108.4px;--n:9"/><text class="line" x="576" y="189">grep -rn &quot;func (j \*RayCluster)&quot; pkg/controller/job…</text></g>
+<g class="call look" data-call="10" tabindex="-1"><rect class="hit" x="0" y="193" width="900" height="15"/><rect class="ghost" x="153.4" y="195" width="13.5" height="11" rx="2"/><rect class="block" x="153.4" y="195" width="13.5" height="11" rx="2" style="--d:-108.4px;--n:10"/><text class="line" x="576" y="204">grep -rn &quot;RayClusterPodsetReplicaSizesAnnotation\|R…</text></g>
+<g class="call look" data-call="11" tabindex="-1"><rect class="hit" x="0" y="208" width="900" height="15"/><rect class="ghost" x="168.9" y="210" width="13.5" height="11" rx="2"/><rect class="block" x="168.9" y="210" width="13.5" height="11" rx="2" style="--d:-139.4px;--n:11"/><text class="line" x="576" y="219">sed -n &#x27;250,340p&#x27; pkg/controller/jobs/raycluster/co…</text></g>
+<g class="call look" data-call="12" tabindex="-1"><rect class="hit" x="0" y="223" width="900" height="15"/><rect class="ghost" x="184.3" y="225" width="13.5" height="11" rx="2"/><rect class="block" x="184.3" y="225" width="13.5" height="11" rx="2" style="--d:-154.9px;--n:12"/><text class="line" x="576" y="234">sed -n &#x27;1,110p&#x27; pkg/controller/jobs/raycluster/rayc…</text></g>
+<g class="call look" data-call="13" tabindex="-1"><rect class="hit" x="0" y="238" width="900" height="15"/><rect class="ghost" x="199.8" y="240" width="13.5" height="11" rx="2"/><rect class="block" x="199.8" y="240" width="13.5" height="11" rx="2" style="--d:-170.3px;--n:13"/><text class="line" x="576" y="249">sed -n &#x27;1050,1230p&#x27; pkg/controller/jobs/raycluster/…</text></g>
+<g class="call look" data-call="14" tabindex="-1"><rect class="hit" x="0" y="253" width="900" height="15"/><rect class="ghost" x="215.3" y="255" width="13.5" height="11" rx="2"/><rect class="block" x="215.3" y="255" width="13.5" height="11" rx="2" style="--d:-170.3px;--n:14"/><text class="line" x="576" y="264">grep -rn &quot;GetWorkloadNameExtraPart&quot; --include=*.go …</text></g>
+<g class="call look" data-call="15" tabindex="-1"><rect class="hit" x="0" y="268" width="900" height="15"/><rect class="ghost" x="230.8" y="270" width="13.5" height="11" rx="2"/><rect class="block" x="230.8" y="270" width="13.5" height="11" rx="2" style="--d:-185.8px;--n:15"/><text class="line" x="576" y="279">git log --oneline -S &quot;GetCustomAnnotations&quot; -- pkg/…</text></g>
+<g class="call look" data-call="16" tabindex="-1"><rect class="hit" x="0" y="283" width="900" height="15"/><rect class="ghost" x="246.3" y="285" width="13.5" height="11" rx="2"/><rect class="block" x="246.3" y="285" width="13.5" height="11" rx="2" style="--d:-185.8px;--n:16"/><text class="line" x="576" y="294">git log --oneline -S &quot;GetWorkloadslicingRayClusterC…</text></g>
+<g class="call look" data-call="17" tabindex="-1"><rect class="hit" x="0" y="298" width="900" height="15"/><rect class="ghost" x="261.8" y="300" width="13.5" height="11" rx="2"/><rect class="block" x="261.8" y="300" width="13.5" height="11" rx="2" style="--d:-185.8px;--n:17"/><text class="line" x="576" y="309">git show --stat 80b04a2c8 | head -30</text></g>
+<g class="call look" data-call="18" tabindex="-1"><rect class="hit" x="0" y="313" width="900" height="15"/><rect class="ghost" x="277.3" y="315" width="13.5" height="11" rx="2"/><rect class="block" x="277.3" y="315" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:18"/><text class="line" x="576" y="324">grep -rn &quot;workloadslicing&quot; pkg/controller/jobs/rayc…</text></g>
+<g class="call look" data-call="19" tabindex="-1"><rect class="hit" x="0" y="328" width="900" height="15"/><rect class="ghost" x="292.7" y="330" width="13.5" height="11" rx="2"/><rect class="block" x="292.7" y="330" width="13.5" height="11" rx="2" style="--d:-263.3px;--n:19"/><text class="line" x="576" y="339">sed -n &#x27;330,368p&#x27; pkg/controller/jobs/raycluster/co…</text></g>
+<g class="call change" data-call="20" tabindex="-1"><rect class="hit" x="0" y="343" width="900" height="15"/><rect class="ghost" x="308.2" y="345" width="13.5" height="11" rx="2"/><rect class="block" x="308.2" y="345" width="13.5" height="11" rx="2" style="--d:-216.8px;--n:20"/><text class="line" x="576" y="354">cat &gt; /tmp/patch.py &lt;&lt;&#x27;PYEOF&#x27; import re p=&#x27;pkg/cont…</text></g>
+<g class="call look" data-call="21" tabindex="-1"><rect class="hit" x="0" y="358" width="900" height="15"/><rect class="ghost" x="323.7" y="360" width="13.5" height="11" rx="2"/><rect class="block" x="323.7" y="360" width="13.5" height="11" rx="2" style="--d:-216.8px;--n:21"/><text class="line" x="576" y="369">grep -rn &quot;ParsePodSetReplicaSizes\|ComparePodSetCou…</text></g>
+<g class="call look" data-call="22" tabindex="-1"><rect class="hit" x="0" y="373" width="900" height="15"/><rect class="ghost" x="339.2" y="375" width="13.5" height="11" rx="2"/><rect class="block" x="339.2" y="375" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:22"/><text class="line" x="576" y="384">grep -rn &quot;JobWithCustomAnnotations\|ElasticWorkload…</text></g>
+<g class="call change" data-call="23" tabindex="-1"><rect class="hit" x="0" y="388" width="900" height="15"/><rect class="ghost" x="354.7" y="390" width="13.5" height="11" rx="2"/><rect class="block" x="354.7" y="390" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:23"/><text class="line" x="576" y="399">cd /kueue &amp;&amp; python3 - &lt;&lt;&#x27;PYEOF&#x27; p=&#x27;pkg/controller/…</text></g>
+<g class="call change" data-call="24" tabindex="-1"><rect class="hit" x="0" y="403" width="900" height="15"/><rect class="ghost" x="370.2" y="405" width="13.5" height="11" rx="2"/><rect class="block" x="370.2" y="405" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:24"/><text class="line" x="576" y="414">cd /kueue &amp;&amp; export HOME=/root GOCACHE=/tmp/gocache…</text></g>
+<g class="call change" data-call="25" tabindex="-1"><rect class="hit" x="0" y="418" width="900" height="15"/><rect class="ghost" x="385.7" y="420" width="13.5" height="11" rx="2"/><rect class="block" x="385.7" y="420" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:25"/><text class="line" x="576" y="429">mkdir -p /kueue/tmpcheck &amp;&amp; cat &gt; /kueue/tmpcheck/m…</text></g>
+<g class="call look" data-call="26" tabindex="-1"><rect class="hit" x="0" y="433" width="900" height="15"/><rect class="ghost" x="401.1" y="435" width="13.5" height="11" rx="2"/><rect class="block" x="401.1" y="435" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:26"/><text class="line" x="576" y="444">cd /kueue &amp;&amp; grep -rn &quot;func .*Enable\|SetEnable&quot; pk…</text></g>
+<g class="call look" data-call="27" tabindex="-1"><rect class="hit" x="0" y="448" width="900" height="15"/><rect class="ghost" x="416.6" y="450" width="13.5" height="11" rx="2"/><rect class="block" x="416.6" y="450" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:27"/><text class="line" x="576" y="459">cd /kueue &amp;&amp; ls pkg/features &amp;&amp; grep -rn &quot;^func &quot; p…</text></g>
+<g class="call look" data-call="28" tabindex="-1"><rect class="hit" x="0" y="463" width="900" height="15"/><rect class="ghost" x="432.1" y="465" width="13.5" height="11" rx="2"/><rect class="block" x="432.1" y="465" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:28"/><text class="line" x="576" y="474">cd /kueue &amp;&amp; sed -n &#x27;655,680p&#x27; pkg/features/kube_fe…</text></g>
+<g class="call change" data-call="29" tabindex="-1"><rect class="hit" x="0" y="478" width="900" height="15"/><rect class="ghost" x="447.6" y="480" width="13.5" height="11" rx="2"/><rect class="block" x="447.6" y="480" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:29"/><text class="line" x="576" y="489">cd /kueue &amp;&amp; python3 - &lt;&lt;&#x27;EOF&#x27; p=&#x27;tmpcheck/main.go&#x27;…</text></g>
+<g class="call look" data-call="30" tabindex="-1"><rect class="hit" x="0" y="493" width="900" height="15"/><rect class="ghost" x="463.1" y="495" width="13.5" height="11" rx="2"/><rect class="block" x="463.1" y="495" width="13.5" height="11" rx="2" style="--d:-232.3px;--n:30"/><text class="line" x="576" y="504">cd /kueue &amp;&amp; git branch -a | head; git tag | tail -5</text></g>
+<g class="call look" data-call="31" tabindex="-1"><rect class="hit" x="0" y="508" width="900" height="15"/><rect class="ghost" x="478.6" y="510" width="13.5" height="11" rx="2"/><rect class="block" x="478.6" y="510" width="13.5" height="11" rx="2" style="--d:-247.8px;--n:31"/><text class="line" x="576" y="519">cd /kueue &amp;&amp; grep -rn &quot;RayClusterGenerationAnnotati…</text></g>
+<g class="call change" data-call="32" tabindex="-1"><rect class="hit" x="0" y="523" width="900" height="15"/><rect class="ghost" x="494.1" y="525" width="13.5" height="11" rx="2"/><rect class="block" x="494.1" y="525" width="13.5" height="11" rx="2" style="--d:-247.8px;--n:32"/><text class="line" x="576" y="534">cd /kueue &amp;&amp; rm -rf tmpcheck /tmp/patch.py &amp;&amp; git s…</text></g>
+<g class="call change" data-call="33" tabindex="-1"><rect class="hit" x="0" y="538" width="900" height="15"/><rect class="ghost" x="509.5" y="540" width="13.5" height="11" rx="2"/><rect class="block" x="509.5" y="540" width="13.5" height="11" rx="2" style="--d:-247.8px;--n:33"/><text class="line" x="576" y="549">cd /kueue &amp;&amp; export HOME=/root GOCACHE=/tmp/gocache…</text></g>
+<g class="call change" data-call="34" tabindex="-1"><rect class="hit" x="0" y="553" width="900" height="15"/><rect class="ghost" x="525.0" y="555" width="13.5" height="11" rx="2"/><rect class="block" x="525.0" y="555" width="13.5" height="11" rx="2" style="--d:-247.8px;--n:34"/><text class="line" x="576" y="564">cd /kueue &amp;&amp; export HOME=/root GOCACHE=/tmp/gocache…</text></g>
+<g class="call change" data-call="35" tabindex="-1"><rect class="hit" x="0" y="568" width="900" height="15"/><rect class="ghost" x="540.5" y="570" width="13.5" height="11" rx="2"/><rect class="block" x="540.5" y="570" width="13.5" height="11" rx="2" style="--d:-247.8px;--n:35"/><text class="line" x="576" y="579">submit</text></g>
+<rect class="key look" x="14" y="599" width="10" height="10" rx="2"/><text class="note" x="29" y="608">look-up</text><rect class="key change" x="88" y="599" width="10" height="10" rx="2"/><text class="note" x="103" y="608">change, test or anything unknown</text><text class="note" x="576" y="608">claude-opus-5, a recorded run</text></svg>
