@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+  :root { color-scheme: light; --ink: #191919; --soft: #666; --line: #e7e7e7; --blue: #257de0; }
+  body { margin: 0; background: #f9f9f9; color: var(--ink); font: 15px/1.5 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 1500px; margin: 0 auto; padding: 28px 24px 60px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+  p { margin: 0 0 14px; max-width: 78ch; color: var(--soft); }
+  .numbers { display: flex; gap: 36px; margin: 18px 0 20px; flex-wrap: wrap; }
+  .numbers b { display: block; font-size: 34px; line-height: 1.1; }
+  .numbers span { color: var(--soft); }
+  button { font: inherit; font-weight: 600; padding: 9px 18px; border: 0; border-radius: 8px; background: var(--blue); color: #fff; cursor: pointer; }
+  .both { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 20px; align-items: start; margin-top: 18px; }
+  .card { background: #fff; border: 1px solid #0b0b0b1a; border-radius: 10px; overflow: hidden; }
+  aside { position: sticky; top: 14px; padding: 16px 18px; max-height: 92vh; overflow: auto; }
+  aside h2 { font-size: 16px; margin: 0 0 8px; }
+  aside h3 { font-size: 13px; margin: 14px 0 4px; color: var(--soft); font-weight: 600; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.45 ui-monospace, Consolas, monospace; margin: 0; background: #f9f9f9; padding: 8px 10px; border-radius: 6px; max-height: 240px; overflow: auto; }
+  aside li { margin: 2px 0; } aside ul { margin: 0; padding-left: 18px; }
+  code { font: 12px ui-monospace, Consolas, monospace; }
+  details { margin-top: 24px; } summary { cursor: pointer; font-weight: 600; }
+  table { border-collapse: collapse; margin-top: 10px; background: #fff; } td, th { border-bottom: 1px solid var(--line); padding: 4px 10px; text-align: left; vertical-align: top; }
+  td.n { font-variant-numeric: tabular-nums; text-align: right; }
+  @media (max-width: 1000px) { .both { grid-template-columns: 1fr; } aside { position: static; max-height: none; } }
+</style>
+<main>
+  <h1>This agent used {{BEFORE}} rounds. It needed {{AFTER}}.</h1>
+  <p>A round is one trip to the model. In {{NOTHING}} rounds the agent waited for an answer that its next step did not use. {{CALLS}}. Model: {{MODEL}}.</p>
+  <div class="numbers">
+    <div><b>{{SHARE}}</b><span>of the rounds waited for nothing</span></div>
+    <div><b>{{SENT}}</b><span>less text sent to the model without them</span></div>
+  </div>
+  <button id="go" aria-pressed="false">Squeeze the run</button>
+  <div class="both">
+    <div class="card" id="chart">{{PICTURE}}</div>
+    <aside class="card" id="side" aria-live="polite"><h2>Point at a step</h2><p>You see what it asked, and which earlier answers it had to wait for.</p></aside>
+  </div>
+  <details><summary>The same as a table</summary><table id="table"><tr><th>Step</th><th>Kind</th><th>Round</th><th>Earliest round</th><th>Had to wait for</th></tr></table></details>
+  <details><summary>The task of this run</summary><pre>{{TASK}}</pre></details>
+</main>
+<script>
+const calls = {{DATA}}, svg = document.querySelector('#chart svg'), side = document.getElementById('side'), go = document.getElementById('go')
+const node = n => svg.querySelector(`[data-call="${n}"]`)
+const make = (tag, text) => { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; return e }
+function turn(on) { svg.classList.toggle('tight', on); go.setAttribute('aria-pressed', on); go.textContent = on ? 'Show the run as it was' : 'Squeeze the run' }
+go.onclick = () => turn(!svg.classList.contains('tight'))
+function show(c) {
+  svg.querySelectorAll('.on,.need').forEach(e => e.classList.remove('on', 'need'))
+  node(c.n).classList.add('on')
+  Object.keys(c.needs).forEach(n => node(n)?.classList.add('need'))
+  side.replaceChildren(make('h2', `Step ${c.n}, a ${c.kind}`), make('p', c.was === c.now ? `Round ${c.was}. It could not come earlier.` : `Round ${c.was}. It could have come in round ${c.now}.`), make('pre', c.text))
+  side.append(make('h3', 'Had to wait for'))
+  const list = make('ul'), entries = Object.entries(c.needs)
+  for (const [n, why] of entries) { const li = make('li', `step ${n}: `); li.append(make('code', why.join(', '))); list.append(li) }
+  if (!entries.length) list.append(make('li', c.kind === 'change' ? 'nothing by name, but changes keep their place' : c.now > 1 ? 'no answer. It only stays behind the change (or the new question) before it' : 'nothing'))
+  side.append(list, make('h3', 'Answer (beginning)'), make('pre', c.answer || '(empty)'))
+}
+svg.querySelectorAll('.call').forEach(g => { const c = calls[g.dataset.call - 1]; g.tabIndex = 0; g.onmouseenter = g.onfocus = () => show(c) })
+const table = document.getElementById('table')
+for (const c of calls) { const tr = make('tr'); [c.n, c.kind, c.was, c.now, Object.entries(c.needs).map(([n, w]) => `${n} (${w.join(', ')})`).join('; ') || '-'].forEach((v, i) => { const td = make('td', v); if (i !== 1 && i !== 4) td.className = 'n'; tr.append(td) }); table.append(tr) }
+setTimeout(() => turn(true), 1600)
+</script>
+</html>
