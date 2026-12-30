@@ -1,0 +1,36 @@
+{
+ "runs": 1228,
+ "runs_without_a_call": 2,
+ "agents": 41,
+ "tasks": 218,
+ "rounds": 77819,
+ "rounds_needed": 57080,
+ "waited_for_nothing": 0.267,
+ "waited_for_nothing_95": [
+  0.25,
+  0.283
+ ],
+ "waited_for_nothing_95_when_agents_are_drawn": [
+  0.236,
+  0.297
+ ],
+ "waited_for_nothing_in_the_part_that_the_rules_were_built_on": 0.32,
+ "waited_for_nothing_in_the_part_that_the_rules_never_saw": 0.233,
+ "waited_for_nothing_if_the_next_page_has_to_wait": 0.263,
+ "rounds_with_a_broken_call": 2330,
+ "less_text_sent": 0.229,
+ "less_text_sent_95": [
+  0.21,
+  0.248
+ ],
+ "median_run": 0.211,
+ "a_quarter_of_the_runs_has_at_least": 0.32,
+ "lowest_agent": [
+  "swelike-py/gpt-56-sol-medium-tools-2026",
+  0.049
+ ],
+ "highest_agent": [
+  "qwen3.6-27b",
+  0.424
+ ]
+}
