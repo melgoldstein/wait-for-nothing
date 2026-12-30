@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wait-for-nothing"
+version = "0.1.0"
+description = "Finds the rounds of an AI agent run that waited for an answer nobody used"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND CC-BY-4.0 AND Apache-2.0 AND BSD-3-Clause"  # MIT is ours. The rest is recorded runs, see THIRD_PARTY.md
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+dependencies = []
+
+[project.scripts]
+wait-for-nothing = "wait_for_nothing.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+style = ["ruff>=0.8"]
+measure = ["pyarrow>=18"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 160
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["SIM905"]
