@@ -147,7 +147,7 @@ hits and the others 60%, so it would have failed. We looked at why, and took tes
 - In 3% of the trips the set-up found no call that it could read (DeepSeek V3.2: 34%, Qwen3.5-35B: 32%). They count as needed.
 - Readers and test subjects were Claude models inside Claude Code. It brings its own instructions and settings, and we could not
   choose them. No people read the pairs.
-- All tests pass on Windows. Linux: not tested yet.
+- All tests pass on Windows, and on Windows and Linux in the test run on GitHub. macOS: not tested.
 
 ## Closest projects
 
