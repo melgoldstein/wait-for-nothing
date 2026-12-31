@@ -1,0 +1,1550 @@
+{
+ "pairs": 100,
+ "readers_say": {
+  "not used": 63,
+  "used": 37
+ },
+ "first_two_readers_agree": 0.97,
+ "rules": {
+  "ours": {
+   "called_free": 61,
+   "confirmed": 0.869,
+   "found": 0.841,
+   "agree": 0.82,
+   "confirmed_range_95": [
+    0.78,
+    0.947
+   ],
+   "found_range_95": [
+    0.739,
+    0.938
+   ],
+   "agree_range_95": [
+    0.739,
+    0.896
+   ]
+  },
+  "always free": {
+   "called_free": 100,
+   "confirmed": 0.63,
+   "found": 1.0,
+   "agree": 0.63,
+   "confirmed_range_95": [
+    0.52,
+    0.733
+   ],
+   "found_range_95": [
+    1.0,
+    1.0
+   ],
+   "agree_range_95": [
+    0.52,
+    0.733
+   ]
+  },
+  "new name": {
+   "called_free": 78,
+   "confirmed": 0.769,
+   "found": 0.952,
+   "agree": 0.79,
+   "confirmed_range_95": [
+    0.667,
+    0.861
+   ],
+   "found_range_95": [
+    0.886,
+    1.0
+   ],
+   "agree_range_95": [
+    0.707,
+    0.867
+   ]
+  },
+  "shared name": {
+   "called_free": 22,
+   "confirmed": 0.591,
+   "found": 0.206,
+   "agree": 0.41,
+   "confirmed_range_95": [
+    0.391,
+    0.786
+   ],
+   "found_range_95": [
+    0.113,
+    0.316
+   ],
+   "agree_range_95": [
+    0.308,
+    0.519
+   ]
+  }
+ },
+ "ours_minus": {
+  "always free": {
+   "confirmed": [
+    0.239,
+    0.146,
+    0.341
+   ],
+   "agree": [
+    0.19,
+    0.051,
+    0.327
+   ]
+  },
+  "new name": {
+   "confirmed": [
+    0.1,
+    0.032,
+    0.179
+   ],
+   "agree": [
+    0.03,
+    -0.056,
+    0.117
+   ]
+  },
+  "shared name": {
+   "confirmed": [
+    0.278,
+    0.09,
+    0.473
+   ],
+   "agree": [
+    0.41,
+    0.283,
+    0.531
+   ]
+  }
+ },
+ "only_exact_recordings": {
+  "ours": {
+   "called_free": 51,
+   "confirmed": 0.882,
+   "found": 0.865,
+   "agree": 0.843,
+   "confirmed_range_95": [
+    0.789,
+    0.962
+   ]
+  },
+  "always free": {
+   "called_free": 83,
+   "confirmed": 0.627,
+   "found": 1.0,
+   "agree": 0.627,
+   "confirmed_range_95": [
+    0.512,
+    0.735
+   ]
+  },
+  "pairs": 83,
+  "ours_minus_always_free": [
+   0.256,
+   0.156,
+   0.369
+  ]
+ },
+ "each": [
+  {
+   "case": "case_001",
+   "agent": "swelike-py/qwen-36-moe-35b",
+   "task": "python-scim__scim2-models-139_interface",
+   "a": 5,
+   "b": 6,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_002",
+   "agent": "swelike-py/qwen-36-moe-35b",
+   "task": "pallets__click-3239",
+   "a": 16,
+   "b": 17,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_003",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-low",
+   "task": "sigma67__ytmusicapi-909_interface",
+   "a": 15,
+   "b": 16,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_004",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-medium",
+   "task": "macbre__sql-metadata-625_interface",
+   "a": 12,
+   "b": 13,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_005",
+   "agent": "swelike-py/laguna-m1-tools-no-demo",
+   "task": "pdm-project__pdm-3759",
+   "a": 21,
+   "b": 22,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_006",
+   "agent": "swelike-py/gpt-55-2026-04-23-medium-tools-2026",
+   "task": "agronholm__anyio-1134",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_007",
+   "agent": "swelike-py/glm-52-fix",
+   "task": "schemathesis__schemathesis-3933",
+   "a": 15,
+   "b": 16,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_008",
+   "agent": "swelike-py/claude-opus-4-8-xhigh-tools-2026",
+   "task": "dagster-io__dagster-33605",
+   "a": 9,
+   "b": 10,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_009",
+   "agent": "swelike-py/glm-47-tools-no-demo",
+   "task": "databricks__dbt-databricks-1428",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_010",
+   "agent": "swelike-py/glm-47-tools-no-demo",
+   "task": "pandas-dev__pandas-64816",
+   "a": 15,
+   "b": 16,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_011",
+   "agent": "swelike-py/deepseek-v4-flash",
+   "task": "sqlfluff__sqlfluff-7622",
+   "a": 7,
+   "b": 8,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_012",
+   "agent": "swelike-py/deepseek-v32-tools-no-demo",
+   "task": "celestoai__smolvm-172",
+   "a": 10,
+   "b": 11,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_013",
+   "agent": "swelike-py/gpt-55-2026-04-23-medium-tools-2026",
+   "task": "schemathesis__schemathesis-3933",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_014",
+   "agent": "swelike-py/qwen-36-moe-35b",
+   "task": "sunpy__sunpy-8548_interface",
+   "a": 37,
+   "b": 38,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_015",
+   "agent": "swelike-py/gemini-31-pro-preview-tools",
+   "task": "koxudaxi__datamodel-code-generator-3046",
+   "a": 7,
+   "b": 8,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_016",
+   "agent": "swelike-py/deepseek-v4-pro-tools-no-demo",
+   "task": "conan-io__conan-19750",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_017",
+   "agent": "swelike-py/claude-opus-4-7-tools-2026",
+   "task": "agentscope-ai__qwenpaw-3278",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_018",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-high",
+   "task": "huggingface__huggingface_hub-4056",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_019",
+   "agent": "claude-code-cli/claude-opus-4-7",
+   "task": "alibaba__opensandbox-426",
+   "a": 8,
+   "b": 9,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_020",
+   "agent": "swelike-py/deepseek-v4-pro-tools-no-demo",
+   "task": "python-wheel-build__fromager-1106",
+   "a": 15,
+   "b": 16,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_021",
+   "agent": "swelike-py/claude-opus-4-8-xhigh-tools-2026",
+   "task": "pandas-dev__pandas-64816",
+   "a": 36,
+   "b": 37,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_022",
+   "agent": "swelike-py/claude-sonnet-4-6-tools-2026",
+   "task": "conan-io__conan-19750",
+   "a": 4,
+   "b": 5,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_023",
+   "agent": "swelike-py/minimax-m3-tools-2026",
+   "task": "koxudaxi__datamodel-code-generator-3071",
+   "a": 28,
+   "b": 29,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_024",
+   "agent": "swelike-py/gemini-3-5-flash-tools",
+   "task": "tox-dev__tox-3931",
+   "a": 8,
+   "b": 9,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_025",
+   "agent": "swelike-py/claude-opus-4-6-tools-2026",
+   "task": "deltares__hydrolib-core-1049_interface",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_026",
+   "agent": "claude-code-cli/claude-opus-4-7",
+   "task": "python-wheel-build__fromager-1106",
+   "a": 4,
+   "b": 5,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_027",
+   "agent": "swelike-py/claude-opus-4-8-xhigh-tools-2026",
+   "task": "raullenchai__rapid-mlx-289",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_028",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-xhigh",
+   "task": "sqlfluff__sqlfluff-7617",
+   "a": 49,
+   "b": 50,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_029",
+   "agent": "swelike-py/gemini-3-5-flash-tools",
+   "task": "sunpy__sunpy-8548_interface",
+   "a": 14,
+   "b": 15,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_030",
+   "agent": "swelike-py/qwen35-397b-a17b-tools-no-demo",
+   "task": "getmoto__moto-9903",
+   "a": 18,
+   "b": 19,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_031",
+   "agent": "swelike-py/glm-52-fix",
+   "task": "pyinfra-dev__pyinfra-1665",
+   "a": 11,
+   "b": 12,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_032",
+   "agent": "cursor-cli/composer-2.5",
+   "task": "raullenchai__rapid-mlx-289",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_033",
+   "agent": "swelike-py/minimax-m3-tools-2026",
+   "task": "destine-climate-dt__aqua-2768",
+   "a": 12,
+   "b": 13,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_034",
+   "agent": "swelike-py/gpt-56-sol-medium-tools-2026",
+   "task": "microsoft__qcodes-8039",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_035",
+   "agent": "swelike-py/gpt-55-2026-04-23-medium-tools-2026",
+   "task": "destine-climate-dt__aqua-2768",
+   "a": 6,
+   "b": 7,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_036",
+   "agent": "swelike-py/minimax-m3-tools-2026",
+   "task": "genericmappingtools__pygmt-4463",
+   "a": 30,
+   "b": 31,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_037",
+   "agent": "swelike-py/gpt-55-2026-04-23-xhigh-tools-2026",
+   "task": "containers__ramalama-2487",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_038",
+   "agent": "swelike-py/gpt-56-sol-medium-tools-2026",
+   "task": "pycqa__isort-2491",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_039",
+   "agent": "swelike-py/claude-opus-5-high-tools-2026",
+   "task": "raullenchai__rapid-mlx-289",
+   "a": 4,
+   "b": 5,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_040",
+   "agent": "swelike-py/qwen35-397b-a17b-tools-no-demo",
+   "task": "koxudaxi__datamodel-code-generator-3070",
+   "a": 18,
+   "b": 19,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_041",
+   "agent": "swelike-py/qwen-36-moe-35b",
+   "task": "databricks__dbt-databricks-1428",
+   "a": 12,
+   "b": 13,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_042",
+   "agent": "swelike-py/gpt-55-2026-04-23-xhigh-tools-2026",
+   "task": "tobymao__sqlglot-7457",
+   "a": 12,
+   "b": 13,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_043",
+   "agent": "swelike-py/gpt-54-2026-03-05-medium-tools-2026",
+   "task": "astronomy-commons__lsdb-1349",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_044",
+   "agent": "swelike-py/deepseek-v4-pro-tools-no-demo",
+   "task": "ucfopen__canvasapi-716",
+   "a": 8,
+   "b": 9,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_045",
+   "agent": "swelike-py/gemini-31-pro-preview-tools",
+   "task": "pallets__click-3239",
+   "a": 6,
+   "b": 7,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_046",
+   "agent": "swelike-py/ds-v4-pro-or",
+   "task": "pypa__twine-1309",
+   "a": 4,
+   "b": 5,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_047",
+   "agent": "swelike-py/qwen-36-27b",
+   "task": "stanfordnlp__dspy-9478_interface",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_048",
+   "agent": "swelike-py/kimi-k26-tools-no-demo",
+   "task": "python-wheel-build__fromager-1106",
+   "a": 28,
+   "b": 29,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_049",
+   "agent": "swelike-py/claude-opus-5-high-tools-2026",
+   "task": "nesquena__hermes-webui-330_interface",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_050",
+   "agent": "swelike-py/minimax-m3-tools-2026",
+   "task": "zarr-developers__virtualizarr-979",
+   "a": 8,
+   "b": 9,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_051",
+   "agent": "swelike-py/deepseek-v4-pro-tools-no-demo",
+   "task": "tobymao__sqlglot-7479",
+   "a": 10,
+   "b": 11,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_052",
+   "agent": "swelike-py/gemma-4-31B",
+   "task": "scikit-learn__scikit-learn-33565",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_053",
+   "agent": "swelike-py/qwen-36-27b",
+   "task": "tox-dev__tox-3931",
+   "a": 38,
+   "b": 39,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_054",
+   "agent": "swelike-py/gpt-55-2026-04-23-medium-tools-2026",
+   "task": "pandas-dev__pandas-64796",
+   "a": 23,
+   "b": 24,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_055",
+   "agent": "swelike-py/ds-v4-pro-or",
+   "task": "raullenchai__rapid-mlx-289",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_056",
+   "agent": "swelike-py/claude-opus-4-8-xhigh-tools-2026",
+   "task": "hiero-ledger__hiero-sdk-python-1914_interface",
+   "a": 6,
+   "b": 7,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_057",
+   "agent": "swelike-py/gpt-54-2026-03-05-medium-tools-2026",
+   "task": "tox-dev__tox-3931",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_058",
+   "agent": "swelike-py/minimax-m3-tools-2026",
+   "task": "scrapy__scrapy-7351_interface",
+   "a": 5,
+   "b": 6,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_059",
+   "agent": "swelike-py/claude-opus-4-7-tools-2026",
+   "task": "copier-org__copier-2646",
+   "a": 8,
+   "b": 9,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_060",
+   "agent": "swelike-py/minimax-m3-tools-2026",
+   "task": "cs-si__eodag-2176",
+   "a": 45,
+   "b": 46,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_061",
+   "agent": "swelike-py/claude-opus-4-8-xhigh-tools-2026",
+   "task": "conan-io__conan-19735_interface",
+   "a": 4,
+   "b": 5,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_062",
+   "agent": "swelike-py/qwen-36-moe-35b",
+   "task": "pypa__build-1027",
+   "a": 9,
+   "b": 10,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_063",
+   "agent": "swelike-py/gpt-54-2026-03-05-medium-tools-2026",
+   "task": "huggingface__huggingface_hub-4056",
+   "a": 10,
+   "b": 11,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_064",
+   "agent": "swelike-py/gemini-3-5-flash-tools",
+   "task": "graphistry__pygraphistry-1277",
+   "a": 26,
+   "b": 27,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_065",
+   "agent": "swelike-py/gemini-3-5-flash-tools",
+   "task": "schemathesis__schemathesis-4087",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_066",
+   "agent": "swelike-py/glm-52",
+   "task": "con__nwb2bids-347_interface",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_067",
+   "agent": "swelike-py/glm-47-tools-no-demo",
+   "task": "copier-org__copier-2646",
+   "a": 30,
+   "b": 31,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_068",
+   "agent": "swelike-py/claude-opus-4-8-xhigh-tools-2026",
+   "task": "astronomy-commons__hats-648",
+   "a": 6,
+   "b": 7,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_069",
+   "agent": "swelike-py/gemini-3-5-flash-tools",
+   "task": "pandas-dev__pandas-64796",
+   "a": 56,
+   "b": 57,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_070",
+   "agent": "swelike-py/qwen-36-27b",
+   "task": "raullenchai__rapid-mlx-228",
+   "a": 13,
+   "b": 14,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_071",
+   "agent": "swelike-py/glm-51-tools-no-demo",
+   "task": "macbre__sql-metadata-625_interface",
+   "a": 9,
+   "b": 10,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_072",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-low",
+   "task": "sqlfluff__sqlfluff-7615",
+   "a": 13,
+   "b": 14,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_073",
+   "agent": "swelike-py/kimi-k26-tools-no-demo",
+   "task": "psd-tools__psd-tools-593",
+   "a": 43,
+   "b": 44,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_074",
+   "agent": "swelike-py/gpt-55-2026-04-23-medium-tools-2026",
+   "task": "spack__spack-52244",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_075",
+   "agent": "swelike-py/minimax-m3-tools-2026",
+   "task": "holoviz__param-1117",
+   "a": 12,
+   "b": 13,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_076",
+   "agent": "cursor-cli/composer-2.5",
+   "task": "zarr-developers__virtualizarr-979",
+   "a": 10,
+   "b": 11,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_077",
+   "agent": "swelike-py/gpt-55-2026-04-23-medium-tools-2026",
+   "task": "pallets-eco__wtforms-892_interface",
+   "a": 4,
+   "b": 5,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_078",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-low",
+   "task": "conan-io__conan-19735_interface",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_079",
+   "agent": "swelike-py/glm-52",
+   "task": "harumiweb__exstruct-113",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_080",
+   "agent": "swelike-py/claude-opus-4-7-tools-2026",
+   "task": "scikit-learn__scikit-learn-33565",
+   "a": 6,
+   "b": 7,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_081",
+   "agent": "swelike-py/claude-opus-4-6-tools-2026",
+   "task": "cs-si__eodag-2176",
+   "a": 21,
+   "b": 22,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_082",
+   "agent": "swelike-py/mimo-v2.5-pro",
+   "task": "psd-tools__psd-tools-593",
+   "a": 15,
+   "b": 16,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_083",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-medium",
+   "task": "pipecat-ai__pipecat-4283",
+   "a": 8,
+   "b": 9,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_084",
+   "agent": "swelike-py/gemini-3-5-flash-tools",
+   "task": "meltano__meltano-9950",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_085",
+   "agent": "swelike-py/laguna-m1-tools-no-demo",
+   "task": "vprusso__toqito-1538",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_086",
+   "agent": "swelike-py/mimo-v2.5-pro",
+   "task": "hiero-ledger__hiero-sdk-python-1914_interface",
+   "a": 6,
+   "b": 7,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_087",
+   "agent": "swelike-py/deepseek-v4-flash",
+   "task": "sunpy__sunpy-8548_interface",
+   "a": 9,
+   "b": 10,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_088",
+   "agent": "swelike-py/gpt-54-2026-03-05-medium-tools-2026",
+   "task": "marshmallow-code__marshmallow-2925_interface",
+   "a": 6,
+   "b": 7,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_089",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-high",
+   "task": "mempalace__mempalace-1004",
+   "a": 107,
+   "b": 108,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_090",
+   "agent": "swelike-py/claude-sonnet-4-6-tools-2026",
+   "task": "pypa__twine-1309",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_091",
+   "agent": "cursor-cli/composer-2.5",
+   "task": "graphistry__pygraphistry-1107_interface",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_092",
+   "agent": "swelike-py/glm-52-fix",
+   "task": "tobymao__sqlglot-7187",
+   "a": 17,
+   "b": 18,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_093",
+   "agent": "claude-code-cli/claude-opus-4-8/effort-low",
+   "task": "oemof__tespy-921",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_094",
+   "agent": "swelike-py/qwen-36-moe-35b",
+   "task": "apache__iceberg-python-3295",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_095",
+   "agent": "claude-code-cli/claude-opus-4-7",
+   "task": "raullenchai__rapid-mlx-227",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_096",
+   "agent": "swelike-py/gpt-55-2026-04-23-medium-tools-2026",
+   "task": "huggingface__huggingface_hub-4056",
+   "a": 2,
+   "b": 3,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_097",
+   "agent": "claude-code-cli/claude-opus-4-7",
+   "task": "raullenchai__rapid-mlx-289",
+   "a": 1,
+   "b": 2,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_098",
+   "agent": "swelike-py/claude-opus-4-7-tools-2026",
+   "task": "vprusso__toqito-1484_interface",
+   "a": 3,
+   "b": 4,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  },
+  {
+   "case": "case_099",
+   "agent": "swelike-py/kimi-k26-tools-no-demo",
+   "task": "azure-samples__azure-search-openai-demo-3025",
+   "a": 7,
+   "b": 8,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "readers": "used"
+  },
+  {
+   "case": "case_100",
+   "agent": "cursor-cli/composer-2.5",
+   "task": "oemof__tespy-921",
+   "a": 20,
+   "b": 21,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "readers": "not used"
+  }
+ ]
+}

@@ -1,0 +1,1514 @@
+{
+ "date": "2026-12-29",
+ "readers": "claude-opus-5-6, 28 desks",
+ "summary": {
+  "first_rules": {
+   "called_free": 40,
+   "confirmed_by_both_readers": 36,
+   "confirmed": 0.9
+  },
+  "readers_agree": "59 of 60"
+ },
+ "pairs": [
+  {
+   "case": 1,
+   "group": "drawn by verdict",
+   "agent": "gpt-5.6-sol",
+   "recording": "gpt-5.6-sol__run-3__gotd__td-1759",
+   "a": 12,
+   "b": 13,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "used"
+   ]
+  },
+  {
+   "case": 2,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-1__kenn-io__agentsview-602",
+   "a": 8,
+   "b": 9,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 3,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-4__docker__docker-agent-2992",
+   "a": 14,
+   "b": 15,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 4,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-3__kubernetes-sigs__kueue-11559",
+   "a": 28,
+   "b": 29,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 5,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-1__cloudnative-pg__cloudnative-pg-10747",
+   "a": 2,
+   "b": 3,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 6,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-3__kubernetes-sigs__kueue-11619",
+   "a": 15,
+   "b": 16,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 7,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-2__kubernetes-sigs__kueue-11619",
+   "a": 7,
+   "b": 8,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 8,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-3__kenn-io__agentsview-602",
+   "a": 1,
+   "b": 2,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 9,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-0__kubernetes-sigs__kueue-11619",
+   "a": 8,
+   "b": 9,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 10,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-3__kubernetes-sigs__kueue-11619",
+   "a": 14,
+   "b": 15,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 11,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-1__kubernetes-sigs__kueue-11559",
+   "a": 86,
+   "b": 87,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 12,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-4__kubernetes-sigs__kueue-11559",
+   "a": 60,
+   "b": 61,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 13,
+   "group": "drawn by verdict",
+   "agent": "gpt-5.6-sol",
+   "recording": "gpt-5.6-sol__run-4__kubernetes-sigs__kueue-11619",
+   "a": 3,
+   "b": 4,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 14,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-0__kubernetes-sigs__kueue-11619",
+   "a": 8,
+   "b": 9,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 15,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-2__kubernetes-sigs__kueue-11559",
+   "a": 53,
+   "b": 54,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 16,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-4__kenn-io__agentsview-602",
+   "a": 15,
+   "b": 16,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 17,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-4__kenn-io__agentsview-602",
+   "a": 12,
+   "b": 13,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 18,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-1__kubernetes-sigs__kueue-11619",
+   "a": 8,
+   "b": 9,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 19,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-4__Gentleman-Programming__gentle-ai-595",
+   "a": 5,
+   "b": 6,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 20,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-4__Gentleman-Programming__gentle-ai-595",
+   "a": 12,
+   "b": 13,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 21,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-3__docker__docker-agent-2992",
+   "a": 15,
+   "b": 16,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 22,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-1__kubernetes-sigs__kueue-11559",
+   "a": 56,
+   "b": 57,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 23,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-1__kubernetes-sigs__kueue-11559",
+   "a": 49,
+   "b": 50,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 24,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-4__Gentleman-Programming__gentle-ai-595",
+   "a": 1,
+   "b": 2,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 25,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-3__apache__dubbo-go-3357",
+   "a": 6,
+   "b": 7,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 26,
+   "group": "drawn by verdict",
+   "agent": "gpt-5.6-sol",
+   "recording": "gpt-5.6-sol__run-2__kenn-io__agentsview-602",
+   "a": 3,
+   "b": 4,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 27,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-4__kubernetes-sigs__kueue-11559",
+   "a": 1,
+   "b": 2,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 28,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-4__kubernetes-sigs__kueue-11559",
+   "a": 44,
+   "b": 45,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 29,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-1__docker__docker-agent-2992",
+   "a": 28,
+   "b": 29,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 30,
+   "group": "drawn by verdict",
+   "agent": "gpt-5.6-sol",
+   "recording": "gpt-5.6-sol__run-3__gotd__td-1759",
+   "a": 5,
+   "b": 6,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 31,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-4__gotd__td-1759",
+   "a": 6,
+   "b": 7,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 32,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-4__gotd__td-1759",
+   "a": 5,
+   "b": 6,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 33,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-3__docker__docker-agent-2992",
+   "a": 5,
+   "b": 6,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 34,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-3__kenn-io__agentsview-602",
+   "a": 7,
+   "b": 8,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 35,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-3__kubernetes-sigs__kueue-11559",
+   "a": 31,
+   "b": 32,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 36,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-1__kubernetes-sigs__kueue-11619",
+   "a": 22,
+   "b": 23,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 37,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-3__Gentleman-Programming__gentle-ai-595",
+   "a": 2,
+   "b": 3,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 38,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-4__docker__docker-agent-2992",
+   "a": 33,
+   "b": 34,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 39,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-1__kubernetes-sigs__kueue-11559",
+   "a": 4,
+   "b": 5,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 40,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-3__Gentleman-Programming__gentle-ai-595",
+   "a": 11,
+   "b": 12,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 41,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-3__kubernetes-sigs__kueue-11619",
+   "a": 15,
+   "b": 16,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 42,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-2__kubernetes-sigs__kueue-11619",
+   "a": 6,
+   "b": 7,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 43,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-0__kubernetes-sigs__kueue-11619",
+   "a": 3,
+   "b": 4,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 44,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-2__kubernetes-sigs__kueue-11559",
+   "a": 13,
+   "b": 14,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 45,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-1__kubernetes-sigs__kueue-11559",
+   "a": 20,
+   "b": 21,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 46,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-2__kubernetes-sigs__kueue-11559",
+   "a": 4,
+   "b": 5,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 47,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-3__kubernetes-sigs__kueue-11559",
+   "a": 8,
+   "b": 9,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 48,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-3__kubernetes-sigs__kueue-11559",
+   "a": 36,
+   "b": 37,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 49,
+   "group": "drawn by verdict",
+   "agent": "gpt-5.6-sol",
+   "recording": "gpt-5.6-sol__run-3__kubernetes-sigs__kueue-11559",
+   "a": 4,
+   "b": 5,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 50,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-2__docker__docker-agent-2992",
+   "a": 3,
+   "b": 4,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 51,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-1__docker__docker-agent-2992",
+   "a": 16,
+   "b": 17,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 52,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-3__Gentleman-Programming__gentle-ai-595",
+   "a": 2,
+   "b": 3,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 53,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-1__kubernetes-sigs__kueue-11559",
+   "a": 5,
+   "b": 6,
+   "first_rules_said": "used",
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 54,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-2__kubernetes-sigs__kueue-11559",
+   "a": 51,
+   "b": 52,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used",
+    "used"
+   ]
+  },
+  {
+   "case": 55,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-1__docker__docker-agent-2992",
+   "a": 24,
+   "b": 25,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 56,
+   "group": "drawn by verdict",
+   "agent": "claude-code",
+   "recording": "claude-code__run-2__cloudnative-pg__cloudnative-pg-10747",
+   "a": 1,
+   "b": 2,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 57,
+   "group": "drawn by verdict",
+   "agent": "gpt-5.6-sol",
+   "recording": "gpt-5.6-sol__run-1__kubernetes-sigs__kueue-11619",
+   "a": 7,
+   "b": 8,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 58,
+   "group": "drawn by verdict",
+   "agent": "opus-5",
+   "recording": "opus-5__run-3__gotd__td-1759",
+   "a": 30,
+   "b": 31,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 59,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-1__kubernetes-sigs__kueue-11559",
+   "a": 23,
+   "b": 24,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 60,
+   "group": "drawn by verdict",
+   "agent": "fable-5",
+   "recording": "fable-5__run-2__apache__dubbo-go-3357",
+   "a": 19,
+   "b": 20,
+   "first_rules_said": "not used",
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used",
+    "not used"
+   ]
+  },
+  {
+   "case": 201,
+   "group": "places in a file",
+   "agent": "fable-5",
+   "recording": "fable-5__run-1__mvanhorn__cli-printing-press-2086",
+   "a": 17,
+   "b": 18,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 202,
+   "group": "places in a file",
+   "agent": "deepseek-v4-pro",
+   "recording": "deepseek-v4-pro__run-4__better-auth__better-auth-9756",
+   "a": 6,
+   "b": 7,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 203,
+   "group": "places in a file",
+   "agent": "claude-code",
+   "recording": "claude-code__run-4__gleam-lang__gleam-5797",
+   "a": 5,
+   "b": 6,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 204,
+   "group": "places in a file",
+   "agent": "cursor",
+   "recording": "cursor__run-4__ueberdosis__tiptap-7896",
+   "a": 8,
+   "b": 9,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 205,
+   "group": "places in a file",
+   "agent": "minimax-m3",
+   "recording": "minimax-m3__run-4__fallow-rs__fallow-913",
+   "a": 32,
+   "b": 33,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 206,
+   "group": "places in a file",
+   "agent": "qwen3.6-27b",
+   "recording": "qwen3.6-27b__run-4__agno-agi__agno-8148",
+   "a": 10,
+   "b": 11,
+   "first_rules_said": null,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 207,
+   "group": "places in a file",
+   "agent": "minimax-m3",
+   "recording": "minimax-m3__run-0__marimo-team__marimo-9754",
+   "a": 10,
+   "b": 11,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 208,
+   "group": "places in a file",
+   "agent": "gpt-5.6-sol",
+   "recording": "gpt-5.6-sol__run-0__fallow-rs__fallow-824",
+   "a": 4,
+   "b": 5,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "used"
+   ]
+  },
+  {
+   "case": 209,
+   "group": "places in a file",
+   "agent": "minimax-m3",
+   "recording": "minimax-m3__run-1__fathah__hermes-desktop-249",
+   "a": 8,
+   "b": 9,
+   "first_rules_said": null,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used"
+   ]
+  },
+  {
+   "case": 210,
+   "group": "places in a file",
+   "agent": "glm-5.2",
+   "recording": "glm-5.2__run-4__cloudnative-pg__cloudnative-pg-10747",
+   "a": 3,
+   "b": 4,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 211,
+   "group": "places in a file",
+   "agent": "glm-5.2",
+   "recording": "glm-5.2__run-4__matrixorigin__matrixone-24632",
+   "a": 13,
+   "b": 14,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 212,
+   "group": "places in a file",
+   "agent": "mimo-v2.5-pro",
+   "recording": "mimo-v2.5-pro__run-4__kubernetes-sigs__kueue-11619",
+   "a": 30,
+   "b": 31,
+   "first_rules_said": null,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used"
+   ]
+  },
+  {
+   "case": 213,
+   "group": "places in a file",
+   "agent": "qwen3.5-35b-a3b",
+   "recording": "qwen3.5-35b-a3b__run-3__ivov__lisette-657",
+   "a": 37,
+   "b": 38,
+   "first_rules_said": null,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used"
+   ]
+  },
+  {
+   "case": 214,
+   "group": "places in a file",
+   "agent": "cursor",
+   "recording": "cursor__run-1__tailscale__tailscale-19847",
+   "a": 30,
+   "b": 31,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 215,
+   "group": "places in a file",
+   "agent": "sonnet-5",
+   "recording": "sonnet-5__run-2__helidon-io__helidon-11979",
+   "a": 5,
+   "b": 6,
+   "first_rules_said": null,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used"
+   ]
+  },
+  {
+   "case": 216,
+   "group": "places in a file",
+   "agent": "minimax-m3",
+   "recording": "minimax-m3__run-0__marimo-team__marimo-9754",
+   "a": 25,
+   "b": 26,
+   "first_rules_said": null,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used"
+   ]
+  },
+  {
+   "case": 217,
+   "group": "places in a file",
+   "agent": "sonnet-5",
+   "recording": "sonnet-5__run-0__marimo-team__marimo-9626",
+   "a": 16,
+   "b": 17,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "not used"
+   },
+   "votes": [
+    "used"
+   ]
+  },
+  {
+   "case": 218,
+   "group": "places in a file",
+   "agent": "qwen3.6-27b",
+   "recording": "qwen3.6-27b__run-4__agno-agi__agno-8148",
+   "a": 23,
+   "b": 24,
+   "first_rules_said": null,
+   "says": {
+    "ours": "used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 219,
+   "group": "places in a file",
+   "agent": "qwen3.6-35b-a3b",
+   "recording": "qwen3.6-35b-a3b__run-1__kubernetes-sigs__kueue-11559",
+   "a": 24,
+   "b": 25,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used"
+   ]
+  },
+  {
+   "case": 220,
+   "group": "places in a file",
+   "agent": "cursor",
+   "recording": "cursor__run-1__tailscale__tailscale-19847",
+   "a": 16,
+   "b": 17,
+   "first_rules_said": null,
+   "says": {
+    "ours": "not used",
+    "always free": "not used",
+    "new name": "not used",
+    "shared name": "used"
+   },
+   "votes": [
+    "not used"
+   ]
+  }
+ ]
+}

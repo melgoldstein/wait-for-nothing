@@ -1,0 +1,1232 @@
+[
+ {
+  "desk": 1,
+  "case": "case_014",
+  "verdict": "not used",
+  "reason": "The answer to A was empty and gave no name or path. CoordinateAttribute was already seen in sunpy's frameattributes.py (its import and base class), the site-packages folder was in earlier calls, and attributes.py is astropy's usual file for that class. Looking up that class makes sense without knowing that A found nothing."
+ },
+ {
+  "desk": 1,
+  "case": "case_018",
+  "verdict": "not used",
+  "reason": "Both search words are in the task, the /huggingface_hub root was in earlier calls, and tests is a usual folder name. The agent had said before call A that it wanted to check for existing tests. B repeats A's pattern, which suggests it does not build on A's list of three src files."
+ },
+ {
+  "desk": 1,
+  "case": "case_071",
+  "verdict": "not used",
+  "reason": "The full path of nested_resolver.py was in the answer to call 1, and before call 8 the agent had already said it would check sql_cleaner.py and nested_resolver.py for SQL rendering. The answer to A supports that choice, but B takes no line number or name from it."
+ },
+ {
+  "desk": 1,
+  "case": "case_074",
+  "verdict": "used",
+  "reason": "The files lib/spack/spack/container/__init__.py and container/writers.py appear nowhere before call A; earlier output showed only cmd/containerize.py and test/container/cli.py. The file writers.py in particular comes from the find listing in the answer to A."
+ },
+ {
+  "desk": 1,
+  "case": "case_095",
+  "verdict": "used",
+  "reason": "The task names only output_router.py without a folder, and the earlier file listing did not show it. The full path /Rapid-MLX/vllm_mlx/output_router.py came from the answer to A, which was a find for exactly that location."
+ },
+ {
+  "desk": 2,
+  "case": "case_016",
+  "verdict": "not used",
+  "reason": "The path conan/internal/graph/graph.py and the word version_range are both in the task's traceback (`assert not require.version_range`) and in the agent's own opening words. Nothing in the grep needed the file content shown by A."
+ },
+ {
+  "desk": 2,
+  "case": "case_024",
+  "verdict": "not used",
+  "reason": "The schema file was already open, and the name \"subs\" had appeared many times in earlier answers as \"$ref\": \"#/definitions/subs\". Answer A gave only line 402 for \"deps\", which was already known and is not used in B."
+ },
+ {
+  "desk": 2,
+  "case": "case_028",
+  "verdict": "used",
+  "reason": "The file name fixme.fixed.sql appears only in the directory listing in answer A. Before that the agent had only used the wrong name fixme.sql.fixed, which did not exist."
+ },
+ {
+  "desk": 2,
+  "case": "case_045",
+  "verdict": "not used",
+  "reason": "The commit hash bb7be1f6... was already in an earlier git log answer, next to 6c4a77b..., as the commit that reverts it. Answer A does not mention that hash, and git log -1 is a usual command."
+ },
+ {
+  "desk": 2,
+  "case": "case_053",
+  "verdict": "not used",
+  "reason": "B is the same command as A with tail in place of head; the path, the diff and the number 100 were all known before, and the earlier --stat already pointed to a fairly long diff. The cut-off at 100 lines in A may have prompted it, but no part of B comes from that answer, and head and tail could have been sent together."
+ },
+ {
+  "desk": 3,
+  "case": "case_002",
+  "verdict": "not used",
+  "reason": "The file path and the region around lines 1440-1510 were known before call A: an earlier grep gave hits at lines 1461-1480, and the agent had already printed 1450-1500 and 1460-1485. Nothing in answer A (lines 1385-1420) supplies the new range."
+ },
+ {
+  "desk": 3,
+  "case": "case_075",
+  "verdict": "not used",
+  "reason": "The file, its length (2006 lines) and the methods at about 1518-1656 were known from earlier wc and grep answers. The start line 1500 is just the end of the agent's own range in call A, so B is the next chunk and could have been sent together with A."
+ },
+ {
+  "desk": 3,
+  "case": "case_083",
+  "verdict": "not used",
+  "reason": "The path user_turn_controller.py was in earlier listings and in the answer to call 7, and the pattern user_turn_stop_timeout comes from the task and the agent's own earlier search. Answer A only listed test file names, which B does not use."
+ },
+ {
+  "desk": 3,
+  "case": "case_084",
+  "verdict": "used",
+  "reason": "The path src/meltano/cli/run.py appears only in the file listing of answer A. Before that the agent had seen only src/meltano/__init__.py and the command name 'meltano run', and call A was the search made to find this file."
+ },
+ {
+  "desk": 3,
+  "case": "case_098",
+  "verdict": "not used",
+  "reason": "The path toqito/rand/tests/test_random_ginibre.py was already in the listing from call 1. Answer A showed only the source of random_ginibre.py and gave nothing that B needed."
+ },
+ {
+  "desk": 4,
+  "case": "case_062",
+  "verdict": "used",
+  "reason": "The path /build/tests/test_projectbuilder.py had appeared in an earlier file listing among other test files, but only answer A said that this is the one file containing check_dependency. Call B zooms in on exactly that single hit."
+ },
+ {
+  "desk": 4,
+  "case": "case_073",
+  "verdict": "not used",
+  "reason": "The commit hash 5893da5 came from an earlier git log and git show, and the agent was already looking at the history before it. The ~5 range is ordinary git syntax, and nothing from the has_transparency code in answer A appears in call B."
+ },
+ {
+  "desk": 4,
+  "case": "case_081",
+  "verdict": "not used",
+  "reason": "The path qssearch.py was known from many earlier calls, and the agent had already said it was looking for a good place to add a helper function. The pattern for top-level classes, functions and constants is generic Python and takes nothing from the import lines in answer A."
+ },
+ {
+  "desk": 4,
+  "case": "case_093",
+  "verdict": "used",
+  "reason": "The file path and the idea of 'ref' came from the task and the earlier greps. The attribute name is_set in the pattern 'is_set.*ref' appears nowhere before and is first shown in the code of answer A (self.T.is_set and others), though prior knowledge of the library cannot be fully excluded."
+ },
+ {
+  "desk": 4,
+  "case": "case_099",
+  "verdict": "used",
+  "reason": "The function name and the tests folder were known earlier, but call B repeats the search of call A with a wider scope (all of ./tests/ instead of test_prepdocs.py). That makes sense as a reaction to the empty answer A."
+ },
+ {
+  "desk": 5,
+  "case": "case_001",
+  "verdict": "not used",
+  "reason": "The full path /scim2-models/scim2_models/base.py was already in two earlier find listings. Before call A the agent also said that it would explore the context module and the base module, so call B follows that plan and takes nothing from the content of context.py."
+ },
+ {
+  "desk": 5,
+  "case": "case_010",
+  "verdict": "used",
+  "reason": "Call A searched for the file that defines class Block, and call B greps in pandas/core/internals/blocks.py, a path that the answer to A listed and that appears nowhere earlier. Only 'def where' came from before (the agent's words 'check the Block's where method' and an earlier grep)."
+ },
+ {
+  "desk": 5,
+  "case": "case_036",
+  "verdict": "not used",
+  "reason": "The name grdmask comes from the task, and the folder pygmt/src/ with one file per function comes from earlier listings; git log with --all --oneline and head is a usual command that already has the same form in call A. The answer to A only listed unrelated commits, and nothing from it appears in call B."
+ },
+ {
+  "desk": 5,
+  "case": "case_068",
+  "verdict": "used",
+  "reason": "The path of table_properties.py was in an earlier listing, but the agent had never opened the file. The line range 85-115 fits the grep hits at lines 95 and 98 (skymap_order, skymap_alt_orders), which only the answer to A gave."
+ },
+ {
+  "desk": 5,
+  "case": "case_090",
+  "verdict": "not used",
+  "reason": "The file twine/utils.py comes from the traceback in the task (check_status_code), and the repository root /twine is also in the task; a package folder with the same name in the root is the usual layout. The answer to A does show the folder /twine/twine, but it does not list utils.py, so the agent could have sent this call without it."
+ },
+ {
+  "desk": 6,
+  "case": "case_005",
+  "verdict": "used",
+  "reason": "The path /pdm/src/pdm/project/core.py never appears before call A; earlier listings show only the project folder and a different file, /pdm/src/pdm/core.py. The line 'from pdm.project.core import Project' in answer A is what showed that Project lives in project/core.py."
+ },
+ {
+  "desk": 6,
+  "case": "case_060",
+  "verdict": "not used",
+  "reason": "The full path of pydantic/fields.py and the search word _Attrs were already in the agent's own call 44, which was the same grep without 'head -20'; the site-packages folder came from the earlier 'pip show' answer. Answer A only confirmed a path that the agent already had."
+ },
+ {
+  "desk": 6,
+  "case": "case_063",
+  "verdict": "not used",
+  "reason": "The word tqdm_class comes from the task, and the tests folder and the snapshot/file download test files were listed in earlier answers. The two source lines in answer A had also been seen before, and nothing in call B depends on them."
+ },
+ {
+  "desk": 6,
+  "case": "case_066",
+  "verdict": "not used",
+  "reason": "'ls -la' is a usual command for exploring a repository, and the agent had already said that it would explore the structure more thoroughly. The count of 70 files in answer A plays no part in it."
+ },
+ {
+  "desk": 6,
+  "case": "case_069",
+  "verdict": "not used",
+  "reason": "'git diff' without a file name is a usual command that the task itself names next to 'git status' for reviewing changes. The agent already knew that it had made edits, and call B takes nothing from the status output."
+ },
+ {
+  "desk": 7,
+  "case": "case_003",
+  "verdict": "used",
+  "reason": "Commit 334798f and playlists.py were already known, but the range 150-200 is a reaction to answer A. Lines 200-260 turned out to start after the end of get_playlist (get_liked_songs, create_playlist), so the agent stepped back to the lines just before."
+ },
+ {
+  "desk": 7,
+  "case": "case_007",
+  "verdict": "used",
+  "reason": "The path src/schemathesis/specs/openapi/serialization.py appears nowhere before call A; earlier there were only the folder specs/openapi and an import of a different module, schemathesis.transport.serialization. The exact file came from the file list in answer A."
+ },
+ {
+  "desk": 7,
+  "case": "case_029",
+  "verdict": "not used",
+  "reason": "sunpy/coordinates/frameattributes.py was already in the file listing from answer 1, and before call A the agent said it was looking for classes defining frame attributes. Answer A also has hits in this file, but call B has no line number or other detail that only A gave."
+ },
+ {
+  "desk": 7,
+  "case": "case_072",
+  "verdict": "not used",
+  "reason": "The capitalisation rules folder was already used in call 1 (and CP01 is in the task), and git log --oneline --all was used in calls 1 and 2. Nothing from the commit list in answer A appears in call B; it is a parallel look at the history."
+ },
+ {
+  "desk": 7,
+  "case": "case_087",
+  "verdict": "not used",
+  "reason": "metaframes.py was already in the ls listing of sunpy/coordinates/ in answer 5. Answer A, the Helioprojective class source, does not mention metaframes, and call B takes nothing from it."
+ },
+ {
+  "desk": 8,
+  "case": "case_011",
+  "verdict": "used",
+  "reason": "Before A the agent had only seen dialect_ansi_keywords.py and the name NakedIdentifierSegment. Answer A showed that the sqlite dialect is built on dialect_ansi, uses NakedIdentifierSegment without defining it, and has QuotedIdentifierSegment, so searching dialect_ansi.py for these names follows from A (a guess from general knowledge was possible but less likely)."
+ },
+ {
+  "desk": 8,
+  "case": "case_030",
+  "verdict": "used",
+  "reason": "The start line 1452 in the sed range comes only from answer A, which gave 1452 as the line of the function in responses.py. No earlier answer showed that line number."
+ },
+ {
+  "desk": 8,
+  "case": "case_034",
+  "verdict": "used",
+  "reason": "Answer A ended with 'rg: command not found', and call B repeats the same search of the tests (DelegateAttributes, delegates message) with grep -R instead. The words come from the task and call A, but the repeat only makes sense as a reaction to that error."
+ },
+ {
+  "desk": 8,
+  "case": "case_079",
+  "verdict": "not used",
+  "reason": "The path ./src/exstruct/cli/main.py was already in the earlier file listing, and the task names the CLI path as a problem. The agent had already said it would look at the main files mentioned in the issue, and answer A does not mention the CLI."
+ },
+ {
+  "desk": 8,
+  "case": "case_088",
+  "verdict": "not used",
+  "reason": "tests/test_fields.py was already named in call A, and Number and Mapping come from the agent's earlier work and its stated plan to inspect test coverage. Integer, Float, Decimal and Dict are usual marshmallow field names, and the range 1,260 is a generic first chunk, so nothing needed answer A."
+ },
+ {
+  "desk": 9,
+  "case": "case_038",
+  "verdict": "used",
+  "reason": "Call B opens isort/comments.py. That file name is not in the task or any earlier text; it appeared only in the grep hits of answer A (the search words came from the issue)."
+ },
+ {
+  "desk": 9,
+  "case": "case_049",
+  "verdict": "used",
+  "reason": "Call B opens api/onboarding.py. Before call A only the api folder and the topic 'onboarding' were known; the file itself was shown only by the listing and grep in answer A."
+ },
+ {
+  "desk": 9,
+  "case": "case_052",
+  "verdict": "not used",
+  "reason": "The folder sklearn/linear_model is already in the task (links and the diff paths such as sklearn/linear_model/_base.py), and ls is a usual command. Nothing in call B needed answer A."
+ },
+ {
+  "desk": 9,
+  "case": "case_055",
+  "verdict": "not used",
+  "reason": "The folder vllm_mlx/reasoning/ is named many times in the task and in the agent's own words before call A. The root listing in answer A was not needed for it."
+ },
+ {
+  "desk": 9,
+  "case": "case_096",
+  "verdict": "not used",
+  "reason": "The path src/huggingface_hub/utils/tqdm.py came from answer 1, and lines 1-240 are simply the part before the range 240-330 that the agent chose itself in call A. The tests folder and the words tqdm and progress were known from the task and answer 1, so call B could have been sent together with call A."
+ },
+ {
+  "desk": 10,
+  "case": "case_021",
+  "verdict": "used",
+  "reason": "Call A listed the whatsnew folder because the agent said it had to find the whatsnew file, and call B opens v3.1.0.rst, a file name that appears only in that listing. The version 3.1.0.dev0 was printed earlier, so the name could have been guessed, but the agent was looking it up; the section headings and the _whatsnew_310 label are general pandas knowledge."
+ },
+ {
+  "desk": 10,
+  "case": "case_039",
+  "verdict": "not used",
+  "reason": "minimax_parser.py and harmony_parser.py are both named with full paths in the task and were in the earlier listing of vllm_mlx/reasoning/. Nothing in call B comes from the content of think_parser.py."
+ },
+ {
+  "desk": 10,
+  "case": "case_051",
+  "verdict": "not used",
+  "reason": "MLTranslate and MLForecast were in the earlier printout of the BigQuery parser, next to exp.Predict, and MLWeights, MLEvaluate and MLPredict are guesses from general BigQuery ML names. Answer A had only an irrelevant dml.py match, and searching for the class names makes sense without it."
+ },
+ {
+  "desk": 10,
+  "case": "case_067",
+  "verdict": "not used",
+  "reason": "rmtree and handle_remove_readonly were already visible in the _cleanup method shown in the answer just before call A (ANSWER 29), as was the path of _template.py. The few extra lines in answer A are not used in call B."
+ },
+ {
+  "desk": 10,
+  "case": "case_076",
+  "verdict": "not used",
+  "reason": "The path of test_kerchunk.py and its relevant lines (355 to 418, including the inlined-reference tests at 377 and 403) were already in earlier search answers, and the range 340 to 430 fits around them. Answer A only added lines 360 and 407 of the same area, which were not needed to choose this range."
+ },
+ {
+  "desk": 11,
+  "case": "case_058",
+  "verdict": "not used",
+  "reason": "The path /scrapy/tests/test_downloaderslotssettings.py was already listed in answer 1 (files containing DownloaderAwarePriorityQueue). Answer A does not mention that file, and call B is a plain cat of it."
+ },
+ {
+  "desk": 11,
+  "case": "case_059",
+  "verdict": "not used",
+  "reason": "copier/_template.py and the line range 220-260 come from earlier grep answers, which showed _cleanup at line 224 and _temp_clone at lines 239-251. The agent had also already said it would check both _temp_clone and clone before call A."
+ },
+ {
+  "desk": 11,
+  "case": "case_077",
+  "verdict": "not used",
+  "reason": "All four test files (test_field, test_string, test_boolean, test_hidden) were in the earlier 'ls tests/fields' listing. The line ranges are generic starts from line 1, and answer A shows no test files."
+ },
+ {
+  "desk": 11,
+  "case": "case_078",
+  "verdict": "not used",
+  "reason": "The path conan/internal/api/detect/detect_api.py was already in answer 1, and the task names detect_api. The search words emcc, emscripten and version come from the task and call 1."
+ },
+ {
+  "desk": 11,
+  "case": "case_097",
+  "verdict": "not used",
+  "reason": "The folder vllm_mlx/reasoning/ is named repeatedly in the task (for example vllm_mlx/reasoning/gemma4_parser.py), and the root /Rapid-MLX was already used in call A itself. Answer A only confirmed that vllm_mlx exists."
+ },
+ {
+  "desk": 12,
+  "case": "case_004",
+  "verdict": "used",
+  "reason": "Call B is the same read of generator.py (offset 936, limit 12) with only the empty \"pages\" parameter removed. That makes sense only as a reaction to the error in answer A, which said the pages parameter was invalid."
+ },
+ {
+  "desk": 12,
+  "case": "case_040",
+  "verdict": "not used",
+  "reason": "The path src/datamodel_code_generator/types.py and the name DataType both appear in earlier answers (grep output and method signatures), and data_type.literals had already been seen in answer 17. Nothing in call B comes only from the grep lines of answer A."
+ },
+ {
+  "desk": 12,
+  "case": "case_046",
+  "verdict": "not used",
+  "reason": "Before call A the agent had already said it would look at twine/__main__.py, twine/utils.py and twine/commands/upload.py, and utils.py is also in the task's traceback. Call B is just the next file on that list."
+ },
+ {
+  "desk": 12,
+  "case": "case_091",
+  "verdict": "not used",
+  "reason": "All searched names (BoundIR, PlanContext, CypherAST, FrontendBinder) are in the task's interface description, and /pygraphistry is the repository root already contained in call A's path. Answer A's only new item, ir/bound_ir.py, does not appear in call B."
+ },
+ {
+  "desk": 12,
+  "case": "case_092",
+  "verdict": "not used",
+  "reason": "Call B repeats call A's own search pattern on sqlglot/generator.py and sqlglot/parser.py, both files the agent had already opened, and both names were seen in generator.py in answer 16. The duckdb.py line 1883 result from answer A is not used, so the search could have been sent at the same time."
+ },
+ {
+  "desk": 13,
+  "case": "case_015",
+  "verdict": "used",
+  "reason": "Call B prints lines 166-190, which picks up exactly where answer A was cut off at line 169 in the middle of the function. The file path was known before, but the line position of the function and the cut-off point came only from answer A."
+ },
+ {
+  "desk": 13,
+  "case": "case_022",
+  "verdict": "not used",
+  "reason": "Call B just prints the whole of graph_builder.py. That file name and its folder internal/graph were already in the task's traceback, and the /conan/conan root was used in earlier calls."
+ },
+ {
+  "desk": 13,
+  "case": "case_042",
+  "verdict": "not used",
+  "reason": "Call B searches for TokenType.TABLE in sqlglot/parser.py and sqlglot/parsers. The token name was in an earlier tokenizer output and both paths were in earlier answers; answer A (lines 8340-8425) does not contain TokenType.TABLE and gives nothing that B needs."
+ },
+ {
+  "desk": 13,
+  "case": "case_065",
+  "verdict": "used",
+  "reason": "Call B opens docs/reference/configuration.md at line 1110. That file and line number appear only in answer A's grep hit about unexpected query, header, cookie or body parameters, and nowhere earlier."
+ },
+ {
+  "desk": 13,
+  "case": "case_100",
+  "verdict": "not used",
+  "reason": "Call B searches network.py for primary_ref, m_ref, guess.*ref and referenced. The file, m_ref, 'referenced' and the _guess_starting_value names were all in the task or earlier answers, and primary_ref is the agent's own guess that is not in answer A."
+ },
+ {
+  "desk": 14,
+  "case": "case_009",
+  "verdict": "not used",
+  "reason": "The search word text_only_columns is in the task text, and the folder /dbt-databricks and the --include filter were in the task and earlier calls. The answer to A does not contain text_only_columns, and nothing in B depends on it."
+ },
+ {
+  "desk": 14,
+  "case": "case_017",
+  "verdict": "not used",
+  "reason": "Call B only opens src/qwenpaw/app/runner/session.py, a path listed in the answer to call 2 and already used in call A itself. No line number or other detail from the answer to A appears."
+ },
+ {
+  "desk": 14,
+  "case": "case_035",
+  "verdict": "not used",
+  "reason": "check_coordinates and the aqua.core.util package come from code shown earlier (the import line 'from aqua.core.util import check_coordinates' and its use in the area selection). The file name coordinates.py is a guess protected by 2>/dev/null, and neither name appears in the answer to A."
+ },
+ {
+  "desk": 14,
+  "case": "case_056",
+  "verdict": "not used",
+  "reason": "The path src/hiero_sdk_python/hapi/services/basic_types_pb2.pyi and the class name StakingInfo came from an earlier search for 'class StakingInfo'. The answer to A lists only uses of staking fields and does not mention the .pyi file."
+ },
+ {
+  "desk": 14,
+  "case": "case_057",
+  "verdict": "used",
+  "reason": "Call B asks for the remainder of _process_type in schema.py from line 220. That function name appears nowhere before call A, and only the answer to A showed that the function was cut off at line 220."
+ },
+ {
+  "desk": 15,
+  "case": "case_008",
+  "verdict": "not used",
+  "reason": "The commit hash 9afc22e978 came from the earlier git log answers (calls 5 and 8), and the full system.py path had been used in many earlier commands. The --stat answer only shows a shortened path, so the agent could have sent this git show at the same moment as call A."
+ },
+ {
+  "desk": 15,
+  "case": "case_023",
+  "verdict": "used",
+  "reason": "All the strings and the tests/ folder were known earlier. But call B is call A repeated with the 'test_' prefix dropped, which makes sense only as a reaction to call A's empty answer."
+ },
+ {
+  "desk": 15,
+  "case": "case_048",
+  "verdict": "used",
+  "reason": "The path src/fromager/bootstrapper.py was in an early file listing and 'remove_dependency' comes from the task. But only the answer to A showed that bootstrapper.py is the file that calls remove_dependency, and call B picks exactly that file to see the context of the call."
+ },
+ {
+  "desk": 15,
+  "case": "case_080",
+  "verdict": "used",
+  "reason": "The test name comes from the task and the file path was already in call A. But call B is a narrower repeat of call A's own search, which makes sense only because A's answer was filled with sparse_container lines, cut at 30, and did not show the test."
+ },
+ {
+  "desk": 15,
+  "case": "case_085",
+  "verdict": "not used",
+  "reason": "The full path /toqito/toqito/state_props/_renyi_utils.py was already in the answer to call 2, next to the file read in call A. The import in A's answer makes the file more relevant, but the agent could have sent this cat at the same moment as call A."
+ },
+ {
+  "desk": 16,
+  "case": "case_006",
+  "verdict": "not used",
+  "reason": "The file tests/test_to_process.py and the start line 260 come from the agent's own call A (it already named the file and read lines 1-260), and 'dill', pyproject.toml, tests and src come from the task and usual names. The answer showed that the file ends well before line 260, so call B is a mechanical continuation that ignores it."
+ },
+ {
+  "desk": 16,
+  "case": "case_025",
+  "verdict": "used",
+  "reason": "'outputdir' and /HYDROLIB-core come from the task, but the package folder 'hydrolib' (lowercase, inside the repo) appears nowhere before call A. Its path was first shown by the file list in answer A."
+ },
+ {
+  "desk": 16,
+  "case": "case_031",
+  "verdict": "used",
+  "reason": "The path is from earlier calls, but the new range 400-430 steps back just before the start of call A's range (420-470). Answer A began in the middle of the docstring of disconnect, with the method header cut off, so call B makes sense as a reaction to that."
+ },
+ {
+  "desk": 16,
+  "case": "case_032",
+  "verdict": "not used",
+  "reason": "The reasoning folder is in the task and in call A, and base.py was already known from the line 'from .base import DeltaMessage, ReasoningParser' in gemma4_parser.py, read in call 1. The agent could have sent this read together with call A."
+ },
+ {
+  "desk": 16,
+  "case": "case_044",
+  "verdict": "not used",
+  "reason": "canvasapi/feature.py and 'class Feature' were already known from the task and from the earlier full print of that file. Answer A showed only User and CourseNickname tests and gave nothing that call B contains."
+ },
+ {
+  "desk": 17,
+  "case": "case_012",
+  "verdict": "not used",
+  "reason": "The path scripts/internal/install-firecracker.sh is in the task and in earlier file listings, and the agent had already run this exact cat in call 5. The empty grep result adds nothing to call B, and reading this script makes sense without it because the issue names it as the place of the KVM check."
+ },
+ {
+  "desk": 17,
+  "case": "case_054",
+  "verdict": "used",
+  "reason": "The file path was known, but the agent had chosen 673-735 as the full body of _validate_listlike. Only answer A showed that the function was cut off in the middle of an if block at line 735, so reading on from 735 to 770 is a reaction to that."
+ },
+ {
+  "desk": 17,
+  "case": "case_086",
+  "verdict": "not used",
+  "reason": "The search words staked_account_id, staked_node_id, decline_staking_reward and staking_info all come from the task, and the folder /hiero-sdk-python/tests/ comes from the earlier find result. Nothing in call B comes from the content of the test file shown in answer A."
+ },
+ {
+  "desk": 17,
+  "case": "case_089",
+  "verdict": "not used",
+  "reason": "The output file path for background task bokils4s8 was given much earlier, and the agent had already read the same file several times while waiting. Answer A only repeated the fork error seen in many earlier answers, and checking the background test output makes sense without it."
+ },
+ {
+  "desk": 17,
+  "case": "case_094",
+  "verdict": "not used",
+  "reason": "The file path was known from the earlier find result and is the same as in call A. The class names And, Or and Not and the __new__ method are all named in the task, and call B has no line numbers or names taken from the file content in answer A."
+ },
+ {
+  "desk": 18,
+  "case": "case_013",
+  "verdict": "used",
+  "reason": "The path src/schemathesis/specs/openapi/serialization.py does not appear before call A; it first appears in the grep output of answer A. The range 240-520 of checks.py also continues from the helper functions and grep line numbers shown there, while the 'test' folder came from answer 1."
+ },
+ {
+  "desk": 18,
+  "case": "case_019",
+  "verdict": "not used",
+  "reason": "The file path was already known, and offset 650 fits the earlier grep hit at line 660 (_ensure_network_policy_support in the create flow), with more hits at 842-939. Answer A only showed lines 90-249 and gave nothing that points to line 650."
+ },
+ {
+  "desk": 18,
+  "case": "case_027",
+  "verdict": "not used",
+  "reason": "tests/test_streaming_think_router.py is named in the task, and the tests folder and the parser names (gemma, qwen, harmony, deepseek, minimax) were in the first directory listing. Nothing in call B comes from the parser code in answer A."
+ },
+ {
+  "desk": 18,
+  "case": "case_033",
+  "verdict": "used",
+  "reason": "tests/test_fldstat.py was not shown anywhere before call A; it is one of the files listed in answer A. The name could be guessed by convention from fldstat.py, but call B opens a hit from the search that call A had just made."
+ },
+ {
+  "desk": 18,
+  "case": "case_043",
+  "verdict": "used",
+  "reason": "The search word pixel_catalog_file does not appear in the task or earlier; it first appears in answer A, in the generate_data.ipynb grep hits. The src folder was also first shown by the listing in answer A, while write_catalog, to_hats and npix_suffix came from the task."
+ },
+ {
+  "desk": 19,
+  "case": "case_020",
+  "verdict": "used",
+  "reason": "The file name was known and the end line 445 was the agent's own number, but re-reading lines 440-450 straddles the point where answer A stopped, in the middle of get_dependency_edges. It makes sense only as a reaction to that cut-off (and badly joined) end of the output; sent together with A it would mostly repeat A."
+ },
+ {
+  "desk": 19,
+  "case": "case_026",
+  "verdict": "used",
+  "reason": "The file bootstrapper.py and the place to read (offset 370, 30 lines, around line 387) come from the grep hit in answer A. Neither the file nor that line appears as a remove_dependency caller in anything earlier."
+ },
+ {
+  "desk": 19,
+  "case": "case_041",
+  "verdict": "used",
+  "reason": "The path was known from call 11, but the start line 1324 and the range up to 1360 come from the grep hits in answer A (definition at 1324, use at 1359). These line numbers appear nowhere earlier."
+ },
+ {
+  "desk": 19,
+  "case": "case_047",
+  "verdict": "used",
+  "reason": "The path was known from the task and the directory listing, but call B reads the same file again with cat. That makes sense only because the open call in A returned an empty answer."
+ },
+ {
+  "desk": 19,
+  "case": "case_064",
+  "verdict": "not used",
+  "reason": "The search word multi_source comes from the task and from the agent's own earlier grep in the tests file, and lowering.py was already open many times. Answer A does not contain multi_source, and nothing in call B depends on it."
+ },
+ {
+  "desk": 20,
+  "case": "case_037",
+  "verdict": "used",
+  "reason": "The search words check_nvidia and CUDA_VISIBLE_DEVICES appear nowhere before call A and are shown in the code that answer A printed. Only nvidia.com/gpu, find_in_cdi (inside a test name) and the folder names were known earlier."
+ },
+ {
+  "desk": 20,
+  "case": "case_050",
+  "verdict": "not used",
+  "reason": "The file path is the same as in call A, and the start line 100 continues the agent's own 'head -100' in call A. The end line 250 is a round guess, so nothing in call B comes from the content of answer A."
+ },
+ {
+  "desk": 20,
+  "case": "case_061",
+  "verdict": "used",
+  "reason": "The file was already named in call A, but the range 60-130 is centred on lines 91-93, where answer A located the emcc test entry. Those line numbers, and the fact that only this file had matches, came only from answer A."
+ },
+ {
+  "desk": 20,
+  "case": "case_070",
+  "verdict": "not used",
+  "reason": "OutputRouter and the folder /Rapid-MLX/vllm_mlx/ were known from the task and earlier answers. Before call A the agent had already said it wanted to check how the output router is currently used; answer A (base.py) does not mention OutputRouter."
+ },
+ {
+  "desk": 20,
+  "case": "case_082",
+  "verdict": "not used",
+  "reason": "The test file path and the 'def test_composite' names were seen in earlier answers (file listing and head -100 of the same file). Answer A shows only has_transparency code and gives nothing that appears in call B."
+ },
+ {
+  "desk": 21,
+  "case": "case_024",
+  "verdict": "not used",
+  "reason": "The file name was already in use, and \"subs\" came from earlier views of the schema (many \"#/definitions/subs\" references, including next to deps). Answer A only repeated the already known line 402 for \"deps\"."
+ },
+ {
+  "desk": 21,
+  "case": "case_029",
+  "verdict": "not used",
+  "reason": "The path sunpy/coordinates/frameattributes.py was already in an earlier file listing, and before call A the agent said it was looking for classes that define frame attributes. Answer A also shows this file, but call B has no line number or other detail that only A gave."
+ },
+ {
+  "desk": 21,
+  "case": "case_045",
+  "verdict": "not used",
+  "reason": "The commit hash bb7be1f6... came from the earlier git log -S answer (answer 4), which listed it as the revert of 6c4a77ba. Answer A does not contain this hash, and git log -1 is a usual command."
+ },
+ {
+  "desk": 21,
+  "case": "case_054",
+  "verdict": "used",
+  "reason": "The file and the start line 735 come from the agent's own call A, which was meant to show the full _validate_listlike body. Reading on from 735 makes sense only because answer A showed the function cut off in the middle of its last if block at that line."
+ },
+ {
+  "desk": 21,
+  "case": "case_059",
+  "verdict": "not used",
+  "reason": "The file copier/_template.py and the lines around 224-251 (_cleanup, _temp_clone) came from earlier grep answers. Before call A the agent already said it would check both the _temp_clone logic and the clone function, and answer A gave nothing that call B needs."
+ },
+ {
+  "desk": 22,
+  "case": "case_006",
+  "verdict": "not used",
+  "reason": "The file name tests/test_to_process.py was already in call A, and the range 260-520 simply continues call A's own 1-260 range (the answer even showed that the file ends well before line 260). The word \"dill\" comes from the task, and pyproject.toml, tests and src are known or usual names."
+ },
+ {
+  "desk": 22,
+  "case": "case_023",
+  "verdict": "used",
+  "reason": "Call B repeats call A's search in tests/ but drops the \"test_\" prefix from both names. The names were known earlier, but this wider retry makes sense only because the answer to A was empty."
+ },
+ {
+  "desk": 22,
+  "case": "case_030",
+  "verdict": "used",
+  "reason": "The start line 1452 in the sed command comes only from the answer to call A, which gave line 1452 for update_continuous_backups in responses.py. That number does not appear anywhere earlier."
+ },
+ {
+  "desk": 22,
+  "case": "case_039",
+  "verdict": "not used",
+  "reason": "The paths of minimax_parser.py and harmony_parser.py are named in the task and in an earlier folder listing. The answer to A (think_parser.py) mentions neither, and call B just reads the next files on the known list."
+ },
+ {
+  "desk": 22,
+  "case": "case_083",
+  "verdict": "not used",
+  "reason": "The pattern user_turn_stop_timeout comes from the task and the earlier search, and the path src/pipecat/turns/user_turn_controller.py was in earlier answers, including the search just before call A. The answer to A listed only test file names, and none of them is used in call B."
+ },
+ {
+  "desk": 23,
+  "case": "case_003",
+  "verdict": "used",
+  "reason": "The commit hash and file path were known from earlier (git log answer), but the new line range 150-200 is a step backwards from 200-260. It makes sense only because the answer to A showed that this range began after the end of get_playlist in the old commit, so the continuation code had to be just above."
+ },
+ {
+  "desk": 23,
+  "case": "case_056",
+  "verdict": "not used",
+  "reason": "The path src/hiero_sdk_python/hapi/services/basic_types_pb2.pyi and the class StakingInfo came from an earlier find/grep answer and from the imports already seen. The answer to A only listed uses of the staking fields and gave nothing that call B needed."
+ },
+ {
+  "desk": 23,
+  "case": "case_076",
+  "verdict": "not used",
+  "reason": "The file test_kerchunk.py and the relevant lines (377, 378, 386, 391, 418) of the inlined-reference test were already in the earlier grep answers, and the window 340-430 fits around them. The answer to A added lines 360 and 407 in the same region, but they were not needed for this call."
+ },
+ {
+  "desk": 23,
+  "case": "case_081",
+  "verdict": "not used",
+  "reason": "The file path was known from many earlier calls, and the grep pattern for classes, functions and constants is a generic way to find a place for the helper function, which the agent had already said it was looking for. Nothing in the 60 header lines from A appears in call B."
+ },
+ {
+  "desk": 23,
+  "case": "case_099",
+  "verdict": "used",
+  "reason": "The function name and the tests folder were known earlier, but call B repeats the search of A with a wider scope (all of ./tests/ instead of only test_prepdocs.py). That widening makes sense as a reaction to the empty answer to A."
+ },
+ {
+  "desk": 24,
+  "case": "case_011",
+  "verdict": "used",
+  "reason": "The file dialect_ansi.py and the name QuotedIdentifierSegment do not appear in anything before call A; both appear in the sqlite dialect file, which refers to NakedIdentifierSegment without defining it and builds on ansi. Only the names NakedIdentifierSegment and IdentifierSegment were known earlier, from RF06.py."
+ },
+ {
+  "desk": 24,
+  "case": "case_053",
+  "verdict": "used",
+  "reason": "The path and the git diff command were already known, but the switch from head -100 to tail -100 follows from the answer being cut off at exactly 100 lines in the middle of a hunk. Without seeing that cut-off, there was no known need to ask for the rest."
+ },
+ {
+  "desk": 24,
+  "case": "case_080",
+  "verdict": "used",
+  "reason": "The test name and file were known from the task, but call B repeats call A's search with only the test name. That makes sense only because answer A was filled up to its 30-line limit with sparse_container matches and did not show the test."
+ },
+ {
+  "desk": 24,
+  "case": "case_094",
+  "verdict": "not used",
+  "reason": "The file path was in answer 2 and in call A itself, and the class names And, Or, Not and __new__ are all in the task text. The agent could have sent this grep at the same moment as the cat."
+ },
+ {
+  "desk": 24,
+  "case": "case_100",
+  "verdict": "not used",
+  "reason": "The network.py glob was already used in call 18, and primary_ref, m_ref and 'referenced' all appear in earlier answers, while guess...ref comes from the agent's own talk about guess values. Nothing in the pattern depends on the code lines shown in answer A."
+ },
+ {
+  "desk": 25,
+  "case": "case_016",
+  "verdict": "not used",
+  "reason": "Both the file conan/internal/graph/graph.py and the word version_range come from the traceback in the task and the agent's own first message. The grep could have been sent together with the head command."
+ },
+ {
+  "desk": 25,
+  "case": "case_037",
+  "verdict": "used",
+  "reason": "The search word check_nvidia appears nowhere before call A; the answer to A shows the function check_nvidia, with CUDA_VISIBLE_DEVICES and its call to find_in_cdi. Only nvidia.com/gpu (task) and find_in_cdi (earlier test name) were known before."
+ },
+ {
+  "desk": 25,
+  "case": "case_038",
+  "verdict": "used",
+  "reason": "Call B opens isort/comments.py, a file name that appears nowhere in the task or earlier text and was first shown by the grep output in the answer to A. The other search words (as renamed, attr-defined, alias) come from the task."
+ },
+ {
+  "desk": 25,
+  "case": "case_040",
+  "verdict": "not used",
+  "reason": "types.py was in an earlier directory listing, and the DataType class name and its literals attribute were seen in several earlier answers. Nothing in call B comes only from the grep of base.py in answer A."
+ },
+ {
+  "desk": 25,
+  "case": "case_082",
+  "verdict": "not used",
+  "reason": "The path tests/psd_tools/composite/test_composite.py and the test names starting with test_composite were already seen in earlier answers, where the agent had printed the top of that file. Nothing from the has_transparency code in answer A appears in call B."
+ },
+ {
+  "desk": 26,
+  "case": "case_005",
+  "verdict": "used",
+  "reason": "The path project/core.py does not appear anywhere before call A; earlier text only shows pdm/core.py and 'from pdm.project import Project'. Answer A shows 'from pdm.project.core import Project', which is what points to project/core.py."
+ },
+ {
+  "desk": 26,
+  "case": "case_033",
+  "verdict": "used",
+  "reason": "The file tests/test_fldstat.py never appears before call A (only aqua/core/fldstat/fldstat.py does). Its name comes from the file list in answer A."
+ },
+ {
+  "desk": 26,
+  "case": "case_042",
+  "verdict": "not used",
+  "reason": "TokenType.TABLE was already seen in the earlier tokenizer output, and sqlglot/parser.py and sqlglot/parsers were known from an earlier grep. Answer A contains no TokenType.TABLE and nothing else that call B needs."
+ },
+ {
+  "desk": 26,
+  "case": "case_043",
+  "verdict": "used",
+  "reason": "write_catalog, to_hats and npix_suffix come from the task, but the search word pixel_catalog_file appears only in answer A (the generate_data.ipynb matches). The src and tests folders at the repository root were also shown by the listing in answer A."
+ },
+ {
+  "desk": 26,
+  "case": "case_050",
+  "verdict": "not used",
+  "reason": "The path to manifest.py was known from an earlier ls and was already in call A. The range 100-250 simply continues the agent's own 'head -100', so it needs nothing from the content of answer A."
+ },
+ {
+  "desk": 27,
+  "case": "case_002",
+  "verdict": "not used",
+  "reason": "The file and the region around lines 1440-1510 were already known from an earlier grep (hits at 1461-1480) and from earlier views of 1450-1500 and 1460-1485. Answer A only showed 1385-1420 and gives nothing that points to this range."
+ },
+ {
+  "desk": 27,
+  "case": "case_035",
+  "verdict": "not used",
+  "reason": "The name check_coordinates and its module aqua.core.util came from an earlier answer (the import and call in the area selection code). The file name coordinates.py is a guess (hedged with 2>/dev/null || true) and does not appear in answer A."
+ },
+ {
+  "desk": 27,
+  "case": "case_046",
+  "verdict": "not used",
+  "reason": "twine/utils.py is in the task's traceback, and the agent had already named it as a file to read, and had sent the identical command before. Nothing in answer A (__main__.py) was needed."
+ },
+ {
+  "desk": 27,
+  "case": "case_058",
+  "verdict": "not used",
+  "reason": "The path /scrapy/tests/test_downloaderslotssettings.py was listed in the answer to the first find/grep call, right next to test_scheduler.py. Answer A does not mention that file."
+ },
+ {
+  "desk": 27,
+  "case": "case_061",
+  "verdict": "used",
+  "reason": "The file name was known earlier, but the line range 60-130 is centred on the emcc test entries at lines 91-93, and only the grep output in answer A gave those line numbers and showed that this file holds the emcc test."
+ },
+ {
+  "desk": 28,
+  "case": "case_027",
+  "verdict": "not used",
+  "reason": "The file tests/test_streaming_think_router.py is named in the task. The words in the ls/grep filter match the task topic and the parser file names already listed in answer 1 (gemma4, qwen3, harmony, deepseek, minimax)."
+ },
+ {
+  "desk": 28,
+  "case": "case_047",
+  "verdict": "used",
+  "reason": "The path was already known from the task and answer 2, but call B reads the same file again with cat. That only makes sense as a reaction to the empty answer that the 'open' call A returned."
+ },
+ {
+  "desk": 28,
+  "case": "case_052",
+  "verdict": "not used",
+  "reason": "The folder sklearn/linear_model appears several times in the task (links and the test diff), and the shell was already at the repository root. The plain ls needed nothing from answer A."
+ },
+ {
+  "desk": 28,
+  "case": "case_071",
+  "verdict": "not used",
+  "reason": "The full path /sql-metadata/sql_metadata/nested_resolver.py was in an earlier answer. Before call A the agent had already said that it wanted to check nested_resolver.py for SQL rendering."
+ },
+ {
+  "desk": 28,
+  "case": "case_079",
+  "verdict": "not used",
+  "reason": "The path ./src/exstruct/cli/main.py was in the earlier file listing, and before call A the agent said that it would look at the main files mentioned in the issue. Answer A does not mention the cli module."
+ },
+ {
+  "desk": 29,
+  "case": "case_019",
+  "verdict": "not used",
+  "reason": "The path was already known, and the range 650-949 covers the network_mode/network_policy hits at lines 660-939 from the earlier grep (answer 7). Answer A only showed lines 90-249 and pointed to nothing around line 650."
+ },
+ {
+  "desk": 29,
+  "case": "case_034",
+  "verdict": "used",
+  "reason": "Call B repeats the reference search of call A with grep and find, because answer A said 'rg: command not found'. The search words were mostly known from the task and call A, but redoing the search with another tool only makes sense as a reaction to that error."
+ },
+ {
+  "desk": 29,
+  "case": "case_078",
+  "verdict": "not used",
+  "reason": "The path conan/internal/api/detect/detect_api.py was already in the earlier answer 1, and detect_api is named in the task. The search words emcc, emscripten and version come from the task and the agent's first search."
+ },
+ {
+  "desk": 29,
+  "case": "case_085",
+  "verdict": "not used",
+  "reason": "The full path /toqito/toqito/state_props/_renyi_utils.py was already listed in the earlier answer 2. Answer A shows an import from this file, but the agent could have sent the cat command without it."
+ },
+ {
+  "desk": 29,
+  "case": "case_086",
+  "verdict": "not used",
+  "reason": "The search words staked_account_id, staked_node_id, decline_staking_reward and staking_info all come from the task text and the source files read earlier. The tests folder was known from answer 5, so nothing in the call needed answer A."
+ },
+ {
+  "desk": 30,
+  "case": "case_036",
+  "verdict": "not used",
+  "reason": "The path pygmt/src/grdmask.py comes from the task (the grdmask method) and the pygmt/src folder with one file per module that the agent had listed earlier. The log listing in answer A gave no commit hash, name or hint that appears in call B; git log on a path is a usual command."
+ },
+ {
+  "desk": 30,
+  "case": "case_057",
+  "verdict": "used",
+  "reason": "The function name _process_type and the fact that it is cut off at line 220 of schema.py (so 'the remainder' from 220) are visible only in answer A; neither the name nor the length of the file was seen before."
+ },
+ {
+  "desk": 30,
+  "case": "case_074",
+  "verdict": "used",
+  "reason": "The file lib/spack/spack/container/writers.py (and container/__init__.py) was listed only in the find output of answer A; earlier answers showed only cmd/containerize.py and test/container/cli.py."
+ },
+ {
+  "desk": 30,
+  "case": "case_084",
+  "verdict": "used",
+  "reason": "The path src/meltano/cli/run.py appears for the first time in the file list of answer A; before that, only src/meltano/__init__.py was known under src/meltano. The word 'run' is from the task, but the location came from A."
+ },
+ {
+  "desk": 30,
+  "case": "case_089",
+  "verdict": "not used",
+  "reason": "The output file path of background task bokils4s8 was known from much earlier and had been read several times. Answer A only repeated the same fork error as many calls before it, so the agent could have sent this Read at the same moment as call A."
+ },
+ {
+  "desk": 31,
+  "case": "case_009",
+  "verdict": "not used",
+  "reason": "The search word text_only_columns is named several times in the task, and the folder /dbt-databricks and the --include=\"*.py\" form were already in the task and in call 2. Nothing in call B comes from the method body that answer A showed."
+ },
+ {
+  "desk": 31,
+  "case": "case_010",
+  "verdict": "used",
+  "reason": "Call A was a search for the file that holds class Block, and call B opens exactly one of the files found, pandas/core/internals/blocks.py. That path does not appear in the task or in any earlier answer (only managers.py does); 'def where' was known before."
+ },
+ {
+  "desk": 31,
+  "case": "case_055",
+  "verdict": "not used",
+  "reason": "The folder vllm_mlx/reasoning/ is given in the task and repeated in the agent's own words before call A. Answer A only showed the top-level folder and did not list reasoning/."
+ },
+ {
+  "desk": 31,
+  "case": "case_073",
+  "verdict": "not used",
+  "reason": "The commit 5893da5 came from an earlier git log and git show, and the range ~5.. is ordinary git syntax. Nothing from the old has_transparency code in answer A appears in call B or is needed for it."
+ },
+ {
+  "desk": 31,
+  "case": "case_092",
+  "verdict": "not used",
+  "reason": "Call B repeats the search pattern of call A on sqlglot/generator.py and sqlglot/parser.py, both of which the agent had already read, and generator.py was already seen using both settings. The one hit in duckdb.py from answer A is not used, and looking up the default in the generator makes sense without it."
+ },
+ {
+  "desk": 32,
+  "case": "case_012",
+  "verdict": "not used",
+  "reason": "The path scripts/internal/install-firecracker.sh is in the task and in earlier answers, and the agent had already printed this same file in call 5. The empty answer to A gave nothing that B needed, and looking at both scripts was already the agent's plan."
+ },
+ {
+  "desk": 32,
+  "case": "case_013",
+  "verdict": "used",
+  "reason": "The file src/schemathesis/specs/openapi/serialization.py appears nowhere before call A; its path came only from the grep output in answer A. The checks.py path and the test folder were already known from answer 1."
+ },
+ {
+  "desk": 32,
+  "case": "case_022",
+  "verdict": "not used",
+  "reason": "The file conan/internal/graph/graph_builder.py is named in the traceback in the task, and the folder /conan/conan/internal/graph/ was already used in earlier calls and in call A. Answer A also lists the file, but B is a plain cat with no line numbers or other detail from A."
+ },
+ {
+  "desk": 32,
+  "case": "case_025",
+  "verdict": "used",
+  "reason": "The word outputdir comes from the task, but the package folder /HYDROLIB-core/hydrolib is not named in the task or anywhere earlier. The agent first saw it in the file list in answer A."
+ },
+ {
+  "desk": 32,
+  "case": "case_064",
+  "verdict": "not used",
+  "reason": "The search word multi_source comes from the issue text and the agent's own earlier grep in the tests file, and the lowering.py path was used in many earlier calls. Answer A does not contain multi_source, and nothing in B depends on it."
+ },
+ {
+  "desk": 33,
+  "case": "case_020",
+  "verdict": "used",
+  "reason": "The file name was known, but the narrow range 440-450 is exactly where the answer to A showed the missing blank line between _remove_orphaned_node and get_dependency_edges. The earlier edit output stopped at line 426, so B is a reaction to that spot in answer A."
+ },
+ {
+  "desk": 33,
+  "case": "case_041",
+  "verdict": "used",
+  "reason": "The path to impl.py came from an earlier answer, but the line range 1324-1360 comes from the grep hits in answer A (1324, 1336, 1359). Those line numbers appear nowhere earlier."
+ },
+ {
+  "desk": 33,
+  "case": "case_062",
+  "verdict": "used",
+  "reason": "The search word check_dependency was known, and test_projectbuilder.py was only one of several files in an earlier listing. That this file is the one containing check_dependency came only from answer A, whose single hit is the file B searches."
+ },
+ {
+  "desk": 33,
+  "case": "case_069",
+  "verdict": "not used",
+  "reason": "B is a plain 'git diff' with no file name or other detail from the answer. It is a usual command, the task text names it next to 'git status', and the agent already knew it had made edits."
+ },
+ {
+  "desk": 33,
+  "case": "case_077",
+  "verdict": "not used",
+  "reason": "The four test files (test_field, test_string, test_boolean, test_hidden) were all in the earlier 'ls tests/fields' answer, and the line ranges are generic starts from line 1. Answer A showed only widget exports, SubmitField hits and docs files, none of which appear in B."
+ },
+ {
+  "desk": 34,
+  "case": "case_021",
+  "verdict": "used",
+  "reason": "Call B opens doc/source/whatsnew/v3.1.0.rst. Just before call A the agent said it still had to find the whatsnew file, and the listing in answer A is the first place that file name appears; only the version string 3.1.0.dev0 was seen earlier. The section names in the search are general pandas knowledge."
+ },
+ {
+  "desk": 34,
+  "case": "case_051",
+  "verdict": "not used",
+  "reason": "MLTranslate and MLForecast were already visible in the BigQuery parser file read earlier, and the other ML* names are guesses in the same style that do not appear in answer A. The folder sqlglot/ was known, and the search makes sense without the nearly empty answer A."
+ },
+ {
+  "desk": 34,
+  "case": "case_066",
+  "verdict": "not used",
+  "reason": "Call B is a plain 'ls -la' of the current directory, a usual exploration command. It takes nothing from the file count of 70 in answer A."
+ },
+ {
+  "desk": 34,
+  "case": "case_087",
+  "verdict": "not used",
+  "reason": "The path sunpy/coordinates/metaframes.py was in the earlier 'ls -la sunpy/coordinates/' listing (answer 5). Answer A shows the Helioprojective class and does not mention metaframes."
+ },
+ {
+  "desk": 34,
+  "case": "case_096",
+  "verdict": "not used",
+  "reason": "The path of tqdm.py was known from answer 1, and lines 1-240 are just the part before the agent's own range 240-330 in call A. The search for tqdm and progress in tests uses words from the task and usual names, not from answer A."
+ },
+ {
+  "desk": 35,
+  "case": "case_028",
+  "verdict": "used",
+  "reason": "The file name fixme.fixed.sql appears only in the listing in answer A. Before that the agent only knew and tried fixme.sql.fixed, which did not exist."
+ },
+ {
+  "desk": 35,
+  "case": "case_049",
+  "verdict": "used",
+  "reason": "The path api/onboarding.py first appears in answer A (the listing of api and the grep hits). Earlier the agent had only seen that a folder api exists, and the task names the onboarding topic but no file."
+ },
+ {
+  "desk": 35,
+  "case": "case_075",
+  "verdict": "not used",
+  "reason": "Call B just continues the same file from line 1500, where call A's own range ended. The end at 1640 fits earlier answers: the grep gave methods up to 1635, and lines 1630-1700 had already been read."
+ },
+ {
+  "desk": 35,
+  "case": "case_088",
+  "verdict": "not used",
+  "reason": "The file tests/test_fields.py is already named in call A itself, and Number and Mapping come from the task and earlier steps. Integer, Float, Decimal and Dict are usual field names, and the range 1-260 is a generic start of file."
+ },
+ {
+  "desk": 35,
+  "case": "case_093",
+  "verdict": "not used",
+  "reason": "The path connection.py was known from answer 1 and is used in call A itself. The search pattern consists of guessed spellings around Ref and T from the task (_ref, .ref, T_ref, ref_set), with nothing specific taken from the code shown in answer A."
+ },
+ {
+  "desk": 36,
+  "case": "case_014",
+  "verdict": "not used",
+  "reason": "The astropy coordinates folder came from earlier calls, and CoordinateAttribute came from the sunpy frameattributes.py read earlier (it is imported from astropy.coordinates). The file name attributes.py is general astropy knowledge. Answer A was empty and gave none of these parts, and call B fits the plan the agent had already stated, to look at how the observer attribute is handled."
+ },
+ {
+  "desk": 36,
+  "case": "case_015",
+  "verdict": "used",
+  "reason": "The file path was known before, but the line window 166-190 (head -n 190 | tail -n 25) continues exactly where answer A was cut off, at line 169 inside the function. Only answer A gave those line numbers and showed that the rest of the function was missing."
+ },
+ {
+  "desk": 36,
+  "case": "case_032",
+  "verdict": "not used",
+  "reason": "The folder vllm_mlx/reasoning came from the task and the first read. The file base.py was already known from the line 'from .base import DeltaMessage, ReasoningParser' in gemma4_parser.py, read in call 1. Answer A also lists base.py but was not needed for it."
+ },
+ {
+  "desk": 36,
+  "case": "case_060",
+  "verdict": "not used",
+  "reason": "Call B is the same grep for _Attrs on the same full path that the agent had already sent in call 44, with only '| head -20' added. Answer A only confirmed a path the agent already had."
+ },
+ {
+  "desk": 36,
+  "case": "case_091",
+  "verdict": "not used",
+  "reason": "All the search words (BoundIR, PlanContext, CypherAST, FrontendBinder) are in the task's interface description, and /pygraphistry is the repository root already used in call A. Nothing specific to answer A, such as bound_ir.py, appears in call B."
+ },
+ {
+  "desk": 37,
+  "case": "case_017",
+  "verdict": "not used",
+  "reason": "The path src/qwenpaw/app/runner/session.py was already in the earlier answer 2 and in call A itself. Call B opens the file without any line number from answer A."
+ },
+ {
+  "desk": 37,
+  "case": "case_048",
+  "verdict": "used",
+  "reason": "Only answer A showed that bootstrapper.py is the file that calls remove_dependency. Earlier it was just one of many files in a list of DependencyGraph users, so choosing it for a context grep on remove_dependency came from answer A."
+ },
+ {
+  "desk": 37,
+  "case": "case_063",
+  "verdict": "not used",
+  "reason": "The search word tqdm_class comes from the task and earlier answers, and the tests folder was already known from earlier output. Nothing from answer A (the two disable=is_tqdm_disabled lines) appears in call B."
+ },
+ {
+  "desk": 37,
+  "case": "case_097",
+  "verdict": "not used",
+  "reason": "The folder vllm_mlx/reasoning/ is named several times in the task, and the root /Rapid-MLX was already in call A. Answer A showed only the top-level vllm_mlx folder, not the reasoning folder."
+ },
+ {
+  "desk": 37,
+  "case": "case_098",
+  "verdict": "not used",
+  "reason": "The test file test_random_ginibre.py in toqito/rand/tests/ was already listed in answer 1. Call B takes nothing from the source code shown in answer A."
+ },
+ {
+  "desk": 38,
+  "case": "case_001",
+  "verdict": "not used",
+  "reason": "The path scim2_models/base.py was in the earlier file listing (answers 1 and 3), and before call A the agent had already said it would explore the context module and the base module. Nothing in call B comes from the content of context.py."
+ },
+ {
+  "desk": 38,
+  "case": "case_031",
+  "verdict": "used",
+  "reason": "The file path was known earlier, but the new range 400-430 steps back from A's range of 420-470. It makes sense because answer A began at the end of a docstring, in the middle of the disconnect method, so the agent needed the lines just before it."
+ },
+ {
+  "desk": 38,
+  "case": "case_044",
+  "verdict": "not used",
+  "reason": "The file canvasapi/feature.py and the class name Feature were both seen earlier, when the agent printed the whole file and in the obj_or_str grep results. Answer A only showed tests for obj_or_str and gave nothing that call B needed."
+ },
+ {
+  "desk": 38,
+  "case": "case_067",
+  "verdict": "not used",
+  "reason": "The names rmtree and handle_remove_readonly and the path _template.py were already in earlier answers to nearly the same grep for _cleanup (for example answer 29). Answer A added only a few field lines above the method, and call B uses none of them."
+ },
+ {
+  "desk": 38,
+  "case": "case_068",
+  "verdict": "used",
+  "reason": "The file path was in an earlier listing, but the line range 85-115 fits the skymap_order and skymap_alt_orders fields at lines 95 and 98. Only the grep in answer A gave that file as their place and those line numbers."
+ },
+ {
+  "desk": 39,
+  "case": "case_007",
+  "verdict": "used",
+  "reason": "The path src/schemathesis/specs/openapi/serialization.py appears nowhere in the earlier text (only the import schemathesis.transport.serialization, a different module). It came from the file list in answer A."
+ },
+ {
+  "desk": 39,
+  "case": "case_008",
+  "verdict": "not used",
+  "reason": "The commit hash 9afc22e978 and the full path to context/system.py were both in earlier calls and answers, including a git log on that very file that listed this commit. The answer to A gave only a shortened path and nothing that B needed."
+ },
+ {
+  "desk": 39,
+  "case": "case_026",
+  "verdict": "used",
+  "reason": "The file bootstrapper.py and the read position (offset 370, limit 30) come from the hit at bootstrapper.py:387 in answer A. Neither the file nor the line number appears earlier."
+ },
+ {
+  "desk": 39,
+  "case": "case_070",
+  "verdict": "not used",
+  "reason": "The name OutputRouter and the folder /Rapid-MLX/vllm_mlx/ were known from the task and earlier answers. Before call A the agent had already said that it would check how the output router is used, and nothing in base.py prompted the search."
+ },
+ {
+  "desk": 39,
+  "case": "case_095",
+  "verdict": "used",
+  "reason": "The task names output_router.py without its folder, and the earlier listing did not show it. Its location directly in /Rapid-MLX/vllm_mlx/ came from the find result in answer A."
+ },
+ {
+  "desk": 40,
+  "case": "case_004",
+  "verdict": "used",
+  "reason": "Call B is the same Read with the same file, limit and offset, but without the empty 'pages' parameter. That change only makes sense as a reaction to the error in answer A about the invalid 'pages' value."
+ },
+ {
+  "desk": 40,
+  "case": "case_018",
+  "verdict": "used",
+  "reason": "All the words (_get_progress_bar_context, tqdm_class, the usual tests folder) were known before. But call B repeats the search for existing tests with a wider pattern, limited to tests, which makes sense only because answer A showed three src files and no test file."
+ },
+ {
+  "desk": 40,
+  "case": "case_065",
+  "verdict": "used",
+  "reason": "The file docs/reference/configuration.md and line 1110 appear nowhere in the task or earlier answers. Both come directly from one hit in the grep output of answer A."
+ },
+ {
+  "desk": 40,
+  "case": "case_072",
+  "verdict": "not used",
+  "reason": "Call B is a general git log over all branches plus a log of src/sqlfluff/rules/capitalisation/, a folder the agent had already used in its call 1. No commit, file or word from answer A appears in it, so it could have been sent together with call A."
+ },
+ {
+  "desk": 40,
+  "case": "case_090",
+  "verdict": "not used",
+  "reason": "The file twine/utils.py comes from the traceback in the task (check_status_code), and the repository root /twine comes from the shell prompt in the task. Answer A does not list utils.py; it only confirms the usual /twine/twine package folder, which the agent could already have assumed."
+ },
+ {
+  "desk": 41,
+  "case": "case_018",
+  "verdict": "not used",
+  "reason": "Both search words (_get_progress_bar_context, tqdm_class) are in the task and the earlier file read, the repo root /huggingface_hub is known from earlier calls, and 'tests' is a usual folder name that fits the agent's stated plan to check for existing tests. The answer to A listed only src files, which may have prompted the narrower search, but nothing in B comes from it and B makes sense without it."
+ },
+ {
+  "desk": 41,
+  "case": "case_044",
+  "verdict": "not used",
+  "reason": "The file canvasapi/feature.py and the class Feature were already seen in full in an earlier answer (cat -n canvasapi/feature.py). The answer to A only showed obj_or_str tests and gave nothing that B needs."
+ },
+ {
+  "desk": 41,
+  "case": "case_050",
+  "verdict": "not used",
+  "reason": "The path is the same as in call A, and the range 100-250 simply continues the agent's own 'head -100'. No name or line number was taken from the answer to A."
+ },
+ {
+  "desk": 41,
+  "case": "case_053",
+  "verdict": "not used",
+  "reason": "B is the same git diff command as A with tail -100 instead of head -100, to see the other end of the diff. The file and its change size were known from the earlier git diff --stat, so B could have been sent together with A."
+ },
+ {
+  "desk": 41,
+  "case": "case_093",
+  "verdict": "used",
+  "reason": "The file path was known before and 'ref' comes from the task, but the project-specific attribute name 'is_set' in the pattern (is_set.*ref) appears nowhere before call A and is all over the code shown in the answer to A. The search follows from seeing there that the starting-value code checks only self.T.is_set and has no reference case."
+ }
+]
